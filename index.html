@@ -298,7 +298,7 @@ $('#px').addEventListener('click',close);$('#pp').addEventListener('click',()=>{
 addEventListener('keydown',e=>{if(!proj.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight'){show(at+1);auto()}if(e.key==='ArrowLeft'){show(at-1);auto()}});
 
 /* pencil notes */
-const pen=$('#pencil');let on=false;try{if(localStorage.getItem('ecmca-notes')==='on')on=true}catch(e){}
+const pen=$('#pencil');if(!/notes/.test(location.search))pen.hidden=true;let on=false;try{if(localStorage.getItem('ecmca-notes')==='on')on=true}catch(e){}
 const notes=()=>{document.body.classList.toggle('notes',on);pen.textContent=on?'Hide pencil notes':'Show pencil notes';pen.setAttribute('aria-pressed',on)};notes();
 pen.addEventListener('click',()=>{on=!on;notes();try{localStorage.setItem('ecmca-notes',on?'on':'off')}catch(e){}});
 
@@ -315,5 +315,11 @@ $('#copy').addEventListener('click',async()=>{const t=L.dataset.text||'';let ok=
   $('#copied').textContent=ok?'Copied.':'Copy did not work here. Select the text and copy it by hand.'});
 }
 </script>
+<style>.drafts{position:fixed;left:12px;bottom:12px;z-index:45;display:flex;align-items:center;gap:2px;padding:4px 6px 4px 14px;border-radius:999px;background:rgba(20,17,20,.86);color:#F2EEE8;font:500 15px "Alegreya",serif;box-shadow:0 6px 20px rgba(0,0,0,.25);backdrop-filter:blur(6px)}
+.drafts a,.drafts button{display:grid;place-items:center;min-width:38px;height:38px;border-radius:999px;color:#F2EEE8;text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;padding:0 8px}
+.drafts a[aria-current]{background:#F9C11F;color:#3A2C15;font-weight:700}
+.drafts button[aria-pressed=true]{background:#F2EEE8;color:#141114}
+.drafts .dsep{width:1px;height:22px;background:#5a5056;margin:0 4px}</style>
+<nav class="drafts" aria-label="Drafts"><span>Draft</span><a href="" aria-current="page" title="The first draft">1</a><a href="2/" title="Thank you, world">2</a><a href="3/" title="The letter">3</a><a href="4/" title="The plaque">4</a><a href="5/" title="The evening">5</a></nav>
 </body>
 </html>
