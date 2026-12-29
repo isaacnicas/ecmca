@@ -27,6 +27,31 @@ a{color:inherit}
 :focus-visible{outline:2px solid var(--red);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.pm{opacity:.85!important;transform:rotate(var(--rot,-12deg))!important}}
 </style>
+<style>
+.vb{font:400 clamp(34px,5vw,46px)/1 "Nothing You Could Do",cursive;color:#B3261E;margin:0 0 14px;transform:rotate(-2deg);display:inline-block}
+.unph{list-style:none;margin:10px 0 0;padding:0}
+.unph li{padding:18px 0;border-bottom:1px dashed #cfc6b5;font-size:18px}
+.unph li span{display:block;font-size:14px;color:#8a8073;font-style:italic;margin-top:4px}
+.pairs{display:grid;gap:26px;margin-top:34px}
+.pair{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:16px;align-items:center}
+.pair figure{margin:0}.pair img{width:100%;object-fit:cover}
+.pair .ph img{aspect-ratio:4/5;padding:8px;background:#fff;box-shadow:0 8px 16px -8px rgba(60,40,10,.35);transform:rotate(-1.5deg)}
+.pair .ce img{aspect-ratio:1/1;padding:8px 8px 26px;background:#fff;box-shadow:0 8px 16px -8px rgba(60,40,10,.35);transform:rotate(2deg)}
+.pair figcaption{font:22px "Nothing You Could Do",cursive;text-align:center;margin-top:6px}
+.tongues{display:flex;flex-wrap:wrap;gap:14px 10px;justify-content:center;margin:6px 0 26px}
+.tg{width:112px;height:112px;padding:0 10px;border-radius:50%;border:2.5px solid #B3261E;outline:1.5px solid #B3261E;outline-offset:-9px;display:grid;place-content:center;text-align:center;color:#B3261E;transform:rotate(var(--r));font:700 var(--fs,15px)/1.15 "Courier Prime",monospace;opacity:.88}
+.tg small{display:block;font-size:10px;font-weight:400;margin-top:3px}
+.tg .am{font-family:"Abyssinica SIL",serif;font-size:14px}
+.to{font-size:15px;color:#5d554b;margin:-6px 0 18px}.to b{color:#1f1b16}
+.pocket{display:none}.pocket.on{display:block}
+.pocket label{display:grid;gap:4px;font-weight:700;font-size:15px}
+.pocket input{font:17px "Courier Prime",monospace;padding:10px 2px;border:0;border-bottom:1.5px solid #1f1b16;background:transparent;width:100%}
+.pocket .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.pocket button,.pocket a{display:inline-flex;align-items:center;min-height:46px;padding:0 16px;border:1.5px solid #1f1b16;background:none;font:700 15px "Courier Prime",monospace;cursor:pointer;text-decoration:none;color:#1f1b16}
+.pocket button.solid{background:#1f1b16;color:#fffefb}
+@media(max-width:620px){.pair{grid-template-columns:1fr 1fr}.tongues{gap:8px 4px}.tg{width:84px;height:84px;padding:0 6px;font-size:calc(var(--fs,15px)*.8);outline-offset:-7px}.tg small{font-size:9px}.tg .am{font-size:11px}}
+[hidden]{display:none!important}
+</style>
 </head>
 <body>
 
@@ -44,15 +69,23 @@ a{color:inherit}
 .sig{font:clamp(34px,5vw,46px)/1.2 "Nothing You Could Do",cursive;color:#20335a;margin-top:10px}
 .small{font-size:14px;color:var(--soft)}
 </style>
+<article class="sheet pocket" id="pocket" aria-labelledby="h-pk">
+  <p class="vb" id="h-pk">Mesfin's pocket</p>
+  <p>Write a name. You'll get a link to send them. When they open it, this letter is addressed to them.</p>
+  <form id="pkf" novalidate><label>Their name<input id="pkn" maxlength="40" autocomplete="off"></label>
+  <div class="row"><button type="submit" class="solid">Make their letter</button><a id="pkwa" href="#" rel="noopener" hidden>Send on WhatsApp</a><button type="button" id="pkcopy" hidden>Copy link</button></div>
+  <p id="pkmsg" aria-live="polite" class="small" style="margin-top:10px"></p></form>
+</article>
 <article class="sheet" id="top">
   <header class="lh"><img src="../favicon.svg" alt="ECMCA seal"><div><b>Ethio-Canadian Multicultural Association</b><span class="am" lang="am">ኢትዮ-ካናዳ መልቲካልቸራል ማህበር</span><span>Southeast Calgary, Alberta · +1 587-718-2244</span></div></header>
   <p class="date" id="date">Calgary</p>
+  <p class="to" id="to" hidden>Hand-delivered to <b id="toname"></b></p>
   <p class="re">Re:<span class="t">No good deed goes unnoticed.</span><span class="am" lang="am">መልካምነት በጎነት ያሸልማል</span></p>
-  <p>Dear friend,</p>
+  <p>Dear <span id="dear">friend</span>,</p>
   <figure class="stamp right" style="--r:-6deg"><img src="../img/hero.jpg" alt="The award on stage" loading="lazy"><span class="val">25¢</span><div class="cap">The award on stage</div><svg class="pm" viewBox="0 0 150 150" style="--rot:-14deg" aria-hidden="true"><defs><path id="pm0" d="M75 75 m-50 0 a50 50 0 1 1 100 0 a50 50 0 1 1 -100 0"/></defs><circle cx="75" cy="75" r="62" fill="none" stroke="#B3261E" stroke-width="3"/><circle cx="75" cy="75" r="38" fill="none" stroke="#B3261E" stroke-width="2"/><text font-family="Courier Prime,monospace" font-size="13" font-weight="700" fill="#B3261E" letter-spacing="2.5"><textPath href="#pm0">CALGARY · ECMCA · CALGARY ·</textPath></text><text x="75" y="82" text-anchor="middle" font-family="Courier Prime,monospace" font-size="20" font-weight="700" fill="#B3261E">2025</text></svg></figure>
-  <p>Every year, we look for the people who quietly make life better for others. The ones who never ask to be thanked.</p>
+  <p>Every year, we look for the people who quietly make life better for others. Any language, any background, anywhere. The ones who never ask to be thanked.</p>
   <p>When we find them, we write to them, just like this. Then we gather their family and friends, and we thank them out loud.</p>
-  <p>We have been doing this for about ten years, in Calgary, in Addis Ababa and in the United States. It is the best part of my year.</p>
+  <p>We have been doing this for about ten years. It began in our Ethiopian community here in Calgary. Since then it has travelled to Addis Ababa and the United States, and it is open to anyone, from anywhere. It is the best part of my year.</p>
   <figure class="stamp left" style="--r:5deg"><img src="../img/hug-stage.jpg" alt="An embrace after the award" loading="lazy"><span class="val">50¢</span><div class="cap">An embrace after the award</div><svg class="pm" viewBox="0 0 150 150" style="--rot:-7deg" aria-hidden="true"><defs><path id="pm1" d="M75 75 m-50 0 a50 50 0 1 1 100 0 a50 50 0 1 1 -100 0"/></defs><circle cx="75" cy="75" r="62" fill="none" stroke="#B3261E" stroke-width="3"/><circle cx="75" cy="75" r="38" fill="none" stroke="#B3261E" stroke-width="2"/><text font-family="Courier Prime,monospace" font-size="13" font-weight="700" fill="#B3261E" letter-spacing="2.5"><textPath href="#pm1">CALGARY · ECMCA · CALGARY ·</textPath></text><text x="75" y="82" text-anchor="middle" font-family="Courier Prime,monospace" font-size="20" font-weight="700" fill="#B3261E">2025</text></svg></figure>
   <p>If you know someone who deserves a letter like this, please tell me. You will find a page for that at the end.</p>
   <p>With gratitude,</p>
@@ -80,7 +113,19 @@ a{color:inherit}
 .encl td{padding:8px 0;border-bottom:1px dashed #cfc6b5;vertical-align:top}
 .encl td:last-child{text-align:right;color:var(--soft);white-space:nowrap;padding-left:12px}
 </style>
+<article class="sheet" aria-labelledby="h-un">
+  <p class="vb">Notice.</p>
+  <h2 id="h-un" style="font-size:22px;margin-bottom:6px">The unphotographed</h2>
+  <p class="small">Some of the best things people do are never photographed.</p>
+  <ul class="unph">
+    <li>A neighbour who shovels every driveway on the street, all winter long.<span>No photo was taken.</span></li>
+    <li>A nurse who stays an hour after her shift so a stranger isn't alone.<span>No photo was taken.</span></li>
+    <li>A newcomer who translates letters for every family on her floor.<span>No photo was taken.</span></li>
+    <li>A taxi driver who never charges the old man going to the hospital.<span>No photo was taken.</span></li>
+  </ul>
+</article>
 <article class="sheet encl" aria-labelledby="h-enc">
+  <p class="vb">Thank.</p>
   <h2 id="h-enc">Enclosed: the honours</h2>
   <table>
     <tbody>
@@ -95,6 +140,11 @@ a{color:inherit}
       <tr><td>Appreciation awards and special praise</td><td>Addis Ababa</td></tr>
     </tbody>
   </table>
+  <div class="pairs">
+    <div class="pair"><figure class="ph"><img src="../g/ho-02.jpg" alt="An honouree in an embroidered cape receives her certificate at home" loading="lazy"><figcaption>The moment</figcaption></figure><figure class="ce"><img src="../g/cert-a.jpg" alt="Her certificate of appreciation" loading="lazy"><figcaption>The certificate</figcaption></figure></div>
+    <div class="pair"><figure class="ph"><img src="../g/cl-15.jpg" alt="An honouree seated with his trophy and certificate, friends around him" loading="lazy" style="aspect-ratio:4/3"><figcaption>The moment</figcaption></figure><figure class="ce"><img src="../g/cert-b.jpg" alt="His trophy and certificate" loading="lazy" style="aspect-ratio:4/3"><figcaption>What he took home</figcaption></figure></div>
+    <div class="pair"><figure class="ph"><img src="../g/ce-08.jpg" alt="An honouree holds her certificate beside the presenter" loading="lazy"><figcaption>The moment</figcaption></figure><figure class="ce"><img src="../g/cert-c.jpg" alt="Her certificate of appreciation" loading="lazy"><figcaption>The certificate</figcaption></figure></div>
+  </div>
 </article>
 
 <style>
@@ -113,7 +163,10 @@ a{color:inherit}
 .lb .x{top:10px;right:10px}.lb .pv{left:10px;top:50%}.lb .nx{right:10px;top:50%}
 </style>
 <article class="sheet album" aria-labelledby="h-alb">
-  <h2 id="h-alb">From our stamp album</h2>
+  <p class="vb">Celebrate.</p>
+  <h2 id="h-alb">Thank you, in every language</h2>
+  <div class="tongues" id="tongues"></div>
+  <h2>From our stamp album</h2>
   <div class="ssheet" id="ssheet"></div>
 </article>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button class="x" id="lx" aria-label="Close">&times;</button><button class="pv" id="lp" aria-label="Previous">&larr;</button><figure><img id="limg" alt=""><figcaption id="lcap"></figcaption></figure><button class="nx" id="ln" aria-label="Next">&rarr;</button></div>
@@ -150,6 +203,7 @@ a{color:inherit}
 @media(max-width:760px){.pc .grid{grid-template-columns:1fr}}
 </style>
 <article class="sheet pc" aria-labelledby="h-pc">
+  <p class="vb">Pass it on.</p>
   <h2 id="h-pc">Your turn: send a thank-you postcard</h2>
   <div class="grid">
     <form id="pcf" novalidate>
@@ -205,6 +259,13 @@ a{color:inherit}
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const Q=new URLSearchParams(location.search);
+const fn=(Q.get('for')||'').trim().slice(0,40);if(fn){$('#dear').textContent=fn;$('#toname').textContent=fn;$('#to').hidden=false}
+if(Q.has('pocket')){$('#pocket').classList.add('on');const base=location.origin+location.pathname;let link='';
+  $('#pkf').addEventListener('submit',e=>{e.preventDefault();const n=$('#pkn').value.trim();if(!n){$('#pkn').focus();return}link=base+'?for='+encodeURIComponent(n);$('#pkwa').href='https://wa.me/?text='+encodeURIComponent(`${n}, I wrote you a letter: ${link}`);$('#pkwa').hidden=false;$('#pkcopy').hidden=false;$('#pkmsg').textContent=link});
+  $('#pkcopy').addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText(link);ok=true}catch(_){}$('#pkmsg').textContent=ok?'Copied. Send it however you like.':link})}
+const TG=[['Thank you','English'],['Merci','French'],['Asante','Swahili'],['አመሰግናለሁ','Amharic',1],['Gracias','Spanish'],['Shukran','Arabic'],['Salamat','Tagalog'],['Dziękuję','Polish'],['Obrigado','Portuguese'],['Dhanyavaad','Hindi'],['Danke','German'],['Ngiyabonga','Zulu'],['Grazie','Italian'],['Xièxie','Mandarin']];
+$('#tongues').innerHTML=TG.map(([w,l,a],i)=>`<span class="tg" style="--fs:${w.length>8?12:w.length>6?14:15}px;--r:${[-8,6,-3,9,-6,4,-10,7,-4,8,-7,5,-9,3][i]}deg"><span${a?' class="am" lang="am"':''}>${w}</span><small>${l}</small></span>`).join('');
 const d=new Date();$('#date').textContent='Calgary, '+d.toLocaleDateString('en-CA',{year:'numeric',month:'long',day:'numeric'});
 /* postmarks thunk once */
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.6});
