@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ethio-Canadian Multicultural Association</title>
-<meta name="description" content="Thank you for the good you do. The International Appreciation Award, Calgary.">
+<meta name="description" content="A Calgary association that looks for people who quietly do good, in every community, and thanks them in public with the International Appreciation Award.">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="Ethio-Canadian Multicultural Association">
 <meta property="og:description" content="Thank you for the good you do.">
@@ -47,7 +47,27 @@ p{margin:0 0 1em;max-width:58ch}a{color:inherit}
 <ellipse cx="44" cy="34" rx="12" ry="6" fill="#fff" opacity=".12" transform="rotate(-30 44 34)"/></symbol></svg>
 
 <style>
-.cover{position:relative;height:min(100svh,940px);min-height:560px;background:var(--night);color:#fff}
+.tabs{position:sticky;top:0;z-index:50;background:light-dark(rgba(251,250,246,.94),rgba(18,16,19,.94));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.tabs .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:6px max(4vw,18px)}
+.tabs .brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.tabs .brand svg{width:36px;height:36px}.tabs .brand span{font:500 15px/1.1 "Alegreya",serif}
+.tabs nav{margin-left:auto;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}.tabs nav::-webkit-scrollbar{display:none}
+.tabs nav a{display:block;white-space:nowrap;padding:12px 12px 10px;text-decoration:none;font:500 17px/1 "Alegreya",serif;color:var(--soft);border-bottom:2px solid transparent}
+.tabs nav a:hover{color:var(--ink)}.tabs nav a[aria-current=true]{color:var(--ink);border-bottom-color:var(--red)}
+section[id],footer[id]{scroll-margin-top:58px}
+@media(max-width:700px){.tabs .brand span{display:none}.tabs .in{padding:4px 10px;gap:4px}.tabs nav a{padding:12px 9px 10px;font-size:16px}.tabs .brand svg{width:32px;height:32px}}
+</style>
+<div class="tabs"><div class="in"><a class="brand" href="#top" aria-label="Back to the top"><svg aria-hidden="true"><use href="#mD"/></svg><span>Ethio-Canadian<br>Multicultural Association</span></a>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#awards">Awards</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#notice">Nominate</a></nav></div></div>
+<section class="pocket" id="pocket" hidden aria-labelledby="h-pk"><div class="in">
+  <h2 id="h-pk">Make a thank-you link</h2>
+  <p>For an honouree or a nominee. Write their name, then send them the link. The page will open with their name on it.</p>
+  <form id="pkf" novalidate><input id="pkn" maxlength="40" autocomplete="off" aria-label="Their name" placeholder="their name"><button type="submit">Make the link</button></form>
+  <p id="pkout" aria-live="polite"></p>
+</div></section>
+<style>.pocket{background:#FFF4CF;color:#3A2C15;padding:28px max(4vw,18px)}.pocket .in{max-width:760px;margin:0 auto}.pocket h2{font-size:28px;margin-bottom:8px}.pocket form{display:flex;flex-wrap:wrap;gap:10px}.pocket input{flex:1 1 220px;font:inherit;padding:10px 12px;border:1px solid #c9b98a;border-radius:6px;background:#fff}.pocket button,.pocket a.b{min-height:46px;padding:0 20px;border:0;border-radius:999px;background:#B3261E;color:#fff;font:500 17px/1 "Alegreya",serif;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none;margin:10px 10px 0 0}.pocket #pkout{margin-top:10px;word-break:break-all}</style>
+<style>
+.cover{position:relative;height:min(calc(100svh - 50px),900px);min-height:560px;background:var(--night);color:#fff}
 .cover>.fall{position:absolute;inset:0}
 .cover>.fall img{width:100%;height:100%;object-fit:cover;object-position:48% 42%}
 .cover>.fall::after{background:radial-gradient(ellipse 80% 75% at 55% 40%,transparent 35%,rgba(12,8,6,.55) 72%,rgba(12,8,6,.92) 100%),linear-gradient(0deg,rgba(12,8,6,.85) 0%,transparent 45%)}
@@ -59,71 +79,26 @@ p{margin:0 0 1em;max-width:58ch}a{color:inherit}
 .say{position:absolute;z-index:3;left:max(4vw,18px);right:max(4vw,18px);bottom:clamp(36px,7vw,80px);max-width:900px}
 .cover h1{font-size:clamp(46px,8.4vw,116px);line-height:.98;letter-spacing:-.015em}
 .cover h1 em{font-weight:500;color:#FFD98A}
-.cover .am{font-size:clamp(18px,2.2vw,24px);margin:16px 0 26px;opacity:.9}
+.cover .am{font-size:clamp(18px,2.2vw,24px);margin:16px 0 14px;opacity:.9}
+.cover .what{font-size:clamp(18px,1.9vw,22px);line-height:1.45;max-width:44ch;margin:0 0 26px;color:#efe7dc}
 .cta{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:#B3261E;color:#fff;text-decoration:none;font:500 18px/1 "Alegreya",serif}
 .cta:hover{background:#97201a}
-@media(max-width:700px){.mast nav{display:none}.cover{height:auto;min-height:0;padding-bottom:40px}.cover>.fall{position:relative;inset:auto;aspect-ratio:16/10.5}.cover>.fall img{object-position:50% 45%}.cover>.fall::after{background:linear-gradient(180deg,rgba(12,8,6,.55) 0%,transparent 28%,transparent 70%,#141114 100%)}.say{position:relative;left:auto;right:auto;bottom:auto;padding:18px 18px 0}.cover h1{font-size:clamp(40px,11.5vw,56px)}.cover .am{margin:12px 0 22px}}
+@media(max-width:700px){.mast nav{display:none}.cover{height:auto;min-height:0;padding-bottom:40px}.cover>.fall{position:relative;inset:auto;aspect-ratio:16/10.5}.cover>.fall img{object-position:50% 45%}.cover>.fall::after{background:linear-gradient(180deg,rgba(12,8,6,.55) 0%,transparent 28%,transparent 70%,#141114 100%)}.say{position:relative;left:auto;right:auto;bottom:auto;padding:18px 18px 0}.cover h1{font-size:clamp(40px,11.5vw,56px)}.cover .am{margin:12px 0 12px}.cover .what{font-size:18px}}
 </style>
 <header class="cover" id="top">
   <div class="fall rise"><img src="img/hero.jpg" alt="An honouree receives the Appreciation Award trophy on stage while the whole room applauds" width="1800" height="1012" fetchpriority="high"></div>
-  <div class="mast"><svg role="img" aria-label="ECMCA seal"><use href="#mD"/></svg><span>Ethio-Canadian<br>Multicultural Association</span>
-    <nav aria-label="Sections"><a href="#evening">Events</a><a href="#gallery">Gallery</a><a href="#about">About us</a><a href="#notice">Nominate</a></nav></div>
   <div class="say">
-    <h1>Thank you for <em>the good you do.</em></h1>
+    <h1 id="h1">Thank you for <em>the good you do.</em></h1>
     <p class="am" lang="am">መልካምነት በጎነት ያሸልማል</p>
+    <p class="what">We are a Calgary association that looks for people who quietly do good, in every community, and thanks them in public.</p>
     <a class="cta" href="#notice">Nominate someone</a>
     <p class="note" style="color:#d9d2ca">The Amharic is Mesfin's own line from the 2025 magazine; he checks it</p>
   </div>
 </header>
 <div class="ribbon" role="presentation"></div>
 
-<style>
-.motto{padding:clamp(72px,11vw,150px) max(4vw,18px);text-align:center}
-.motto p{margin:0 auto;max-width:24ch;font:500 clamp(28px,4vw,50px)/1.2 "Alegreya",serif;text-wrap:balance}
-.motto .am{font-size:clamp(16px,1.8vw,20px);color:var(--soft);margin-top:24px;max-width:46ch;font-weight:400}
-</style>
-<section class="motto" aria-label="Our purpose">
-  <p>A culture of encouraging, appreciating, recognizing and rewarding those who do good work.</p>
-  <p class="am" lang="am">መልካም ስራ ለሠራ ሰው የማበረታት፣ የማድነቅ፣ ዕውቅና የመስጠትና የመሸለም ባህላችን ይዳብር</p>
-</section>
 
-<style>
-.evening{padding:0 0 clamp(40px,6vw,80px)}
-.scene{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:end;margin-bottom:clamp(64px,10vw,150px)}
-.scene>*{grid-row:1}
-.scene figure{margin:0}
-.scene img{width:100%;height:100%;object-fit:cover}
-.scene h2{position:relative;z-index:2;font-size:clamp(46px,7.6vw,112px);line-height:.92;letter-spacing:-.02em}
-.s1 figure{grid-column:1/9;height:min(80vh,760px)}.s1 h2{grid-column:9/13;margin:0 max(4vw,18px) 6% 0}
-.s2 figure{grid-column:4/13;height:min(78vh,720px)}.s2 h2{grid-column:1/6;align-self:start;margin:6% 0 0 max(4vw,18px)}
-.s3 figure{grid-column:2/7;height:min(92vh,880px)}.s3 h2{grid-column:7/13;align-self:start;margin:10% max(4vw,18px) 0 0}
-.s3 .second{grid-column:8/13;align-self:end;height:auto;margin:0 max(4vw,18px) -8% 0;aspect-ratio:16/10;z-index:1;box-shadow:0 30px 60px -28px rgba(0,0,0,.5)}
-.s4 figure{grid-column:1/13;height:min(74vh,700px)}.s4 h2{position:absolute;left:max(4vw,18px);bottom:7%;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.55)}
-@media(max-width:760px){.scene{display:block;margin-bottom:64px}.scene figure{height:auto!important}.s1 figure img,.s2 figure img{height:auto;aspect-ratio:3/4}.s3 figure img{height:auto;aspect-ratio:9/14}.s4 figure img{height:auto;aspect-ratio:16/10}.scene h2{font-size:clamp(40px,11vw,60px)}.scene h2{margin:-.5em 18px 0!important}.s3 .second{display:none}.s4 h2{position:absolute!important;margin:0!important;bottom:22px}}
-</style>
-<section class="evening" id="evening" aria-label="One evening">
-  <div class="scene s1"><figure class="fall rise"><img src="img/guests.jpg" alt="Guests of many ages and cultures at round tables dressed in white" loading="lazy" width="1000" height="1333"></figure><h2>Our gatherings</h2></div>
-  <div class="scene s2"><figure class="fall rise"><img src="img/trophy-grey.jpg" alt="A man holds his trophy and speaks while the presenter stands beside him" loading="lazy" width="900" height="1200" style="object-position:50% 30%"></figure><h2>The awards</h2></div>
-  <div class="scene s3"><figure class="fall rise"><img src="img/hug-stage.jpg" alt="An honouree embraces a guest moments after receiving her award" loading="lazy" width="900" height="1600"></figure><h2>Moments of thanks</h2><figure class="second rise"><img src="img/hug-certificate.jpg" alt="An honouree holding his certificate embraces the presenter" loading="lazy" width="1400" height="788"></figure></div>
-  <div class="scene s4"><figure class="fall rise"><img src="img/honouree-cape.jpg" alt="An honouree in an embroidered cape, surrounded by family and friends" loading="lazy" width="1400" height="788" style="object-position:50% 35%"></figure><h2>Our community</h2></div>
-</section>
 
-<style>
-.plaques{background:#2a2320;padding:clamp(56px,8vw,110px) max(4vw,18px);display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:clamp(24px,4vw,56px)}
-.plate{width:min(100%,460px);padding:clamp(24px,3.4vw,40px) clamp(22px,3.6vw,44px);border-radius:5px;background:linear-gradient(135deg,#8a6a2c 0%,#e6c878 22%,#b8913e 45%,#f1d892 62%,#a5802f 85%,#d4b061 100%);box-shadow:inset 0 0 0 2px rgba(255,240,200,.5),inset 0 0 0 8px rgba(90,60,20,.35),0 22px 40px -18px rgba(0,0,0,.75);color:#3a2a10;text-align:center;position:relative}
-.plate::before,.plate::after{content:"";position:absolute;top:12px;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c8,#8a6a2c)}
-.plate::before{left:12px}.plate::after{right:12px}
-.plate h3{font:700 clamp(19px,2vw,24px)/1.15 "Alegreya",serif;text-shadow:0 1px 0 rgba(255,240,200,.6)}
-.plate .yr{display:block;font:500 clamp(15px,1.5vw,17px)/1.3 "Alegreya",serif;font-style:italic;margin:6px 0 14px;opacity:.85}
-.plate ul{list-style:none;margin:0;padding:0;font:500 clamp(15px,1.6vw,17px)/1.9 "Alegreya",serif;text-shadow:0 1px 0 rgba(255,240,200,.55)}
-.plate b{font-weight:400;font-style:italic;opacity:.8}
-.plaques .note{flex-basis:100%;text-align:center;margin:0 auto;color:#bfb2a0}
-</style>
-<section class="plaques" aria-label="Appreciation Awards by year">
-  <div class="plate"><h3>Appreciation Awards</h3><span class="yr">2025 · Calgary</span><ul><li>Community service of the year</li><li>Author of the year</li><li>Best service of the year</li><li>Best volunteer service</li><li>Great family of the year <b>USA</b></li><li>Great brother of the year <b>Ethiopia</b></li></ul></div>
-  <div class="plate"><h3>Appreciation Awards</h3><span class="yr">2022 · Addis Ababa</span><ul><li>Appreciation awards and special praise</li></ul></div>
-  <p class="note">Mesfin to confirm which honours belong to which year and city, and add other years</p>
-</section>
 
 <style>
 .gallery{background:var(--bg);padding:clamp(64px,9vw,120px) max(4vw,18px)}
@@ -152,18 +127,13 @@ p{margin:0 0 1em;max-width:58ch}a{color:inherit}
 .proj button{width:48px;height:48px;border:0;background:none;color:#e8e1d8;font:26px/1 "Alegreya",serif;cursor:pointer}
 .proj .x{position:absolute;top:6px;right:8px}
 </style>
-<section class="gallery" id="gallery" aria-labelledby="h-gal">
-  <div class="head"><h2 id="h-gal">Gallery</h2><button class="watch" type="button" id="watch">View as a slideshow</button></div>
-  <div class="album" id="album" aria-live="polite"></div>
-  <nav class="pages" id="pages" aria-label="Album pages"></nav>
-  <p class="note" style="margin:16px auto 0;max-width:1180px">Before going live: who's in each photo, and their OK. Originals from Mesfin's phone will replace the screenshots</p>
-</section>
-<div class="proj" id="proj" role="dialog" aria-modal="true" aria-label="Slideshow"><button class="x" id="px" aria-label="Close slideshow">&times;</button><div class="fall"><img id="pimg" alt=""></div><div class="bar"><button id="pp" aria-label="Previous photo">&larr;</button><span id="pcap"></span><button id="pn" aria-label="Next photo">&rarr;</button></div></div>
-<div class="ribbon" role="presentation"></div>
-
 <style>
+.motto{padding:clamp(72px,11vw,150px) max(4vw,18px) clamp(20px,4vw,40px);text-align:center}
+.motto p{margin:0 auto;max-width:24ch;font:500 clamp(28px,4vw,50px)/1.2 "Alegreya",serif;text-wrap:balance}
+.motto .am{font-size:clamp(16px,1.8vw,20px);color:var(--soft);margin-top:24px;max-width:46ch;font-weight:400}
+</style><style>
 .about{padding:clamp(64px,9vw,130px) max(4vw,18px);max-width:1180px;margin:0 auto}
-.about h2{font-size:clamp(42px,6vw,76px);margin-bottom:clamp(28px,4vw,48px)}
+.about h3.big{font:700 clamp(42px,6vw,76px)/1.04 "Alegreya",serif;color:var(--ink);margin:0 0 clamp(28px,4vw,48px)}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .about .grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);align-items:start}
 .about .fd img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%}
 .about .sig{font:clamp(26px,3.4vw,36px)/1.6 "Homemade Apple",cursive;color:var(--brown);margin-top:14px}
@@ -177,8 +147,13 @@ p{margin:0 0 1em;max-width:58ch}a{color:inherit}
 .board .friends{font-size:17px;color:var(--soft)}.board .friends a{color:var(--ink)}
 @media(max-width:760px){.about .grid,.board{grid-template-columns:1fr}.about .fd img{width:80%}}
 </style>
-<section class="about" id="about" aria-labelledby="h-ab">
-  <h2 id="h-ab">About us</h2>
+<section id="about" aria-labelledby="h-ab"><h2 id="h-ab" class="vh">About us</h2>
+<div class="motto">
+  <p>A culture of encouraging, appreciating, recognizing and rewarding those who do good work.</p>
+  <p class="am" lang="am">መልካም ስራ ለሠራ ሰው የማበረታት፣ የማድነቅ፣ ዕውቅና የመስጠትና የመሸለም ባህላችን ይዳብር</p>
+</div>
+<div class="about">
+  <h3 class="big">About us</h3>
   <div class="grid">
     <div class="fd"><div class="fall rise"><img src="img/founder.jpg" alt="Mesfin Wondimu, founder, beside the association's banner" loading="lazy" width="900" height="1118"></div><div class="sig">Mesfin Wondimu</div><div class="role">Founder &amp; Director</div></div>
     <div>
@@ -194,7 +169,89 @@ p{margin:0 0 1em;max-width:58ch}a{color:inherit}
     <figure class="rise"><img src="img/board.jpg" alt="Three board members in suits and hats at the event hall" loading="lazy" width="690" height="1000"><figcaption>Board members at the event hall, 2025</figcaption></figure>
     <div><p class="friends">With thanks to friends like <a href="https://isaacnicas.github.io/masfins-chair/" rel="noopener">Salon Addis Ababa</a>, and to the families who sponsor each year's awards.</p><p class="note">Board names and roles from Mesfin</p></div>
   </div>
+</div></section>
+<style>
+.awards .head{max-width:1180px;margin:0 auto;padding:clamp(64px,9vw,120px) max(4vw,18px) clamp(32px,5vw,56px)}
+.awards .head h2{font-size:clamp(42px,6vw,76px);margin-bottom:18px}
+.awards .head p{font-size:clamp(19px,1.8vw,22px);max-width:52ch}
+.unph{max-width:1180px;margin:0 auto;padding:clamp(56px,8vw,110px) max(4vw,18px)}
+.unph h3{font-size:clamp(32px,4vw,48px);margin-bottom:10px}
+.unph>p{color:var(--soft);font-size:19px}
+.unph ul{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,56px)}
+.unph li{padding:20px 0;border-top:1px solid var(--rule);font-size:20px;line-height:1.45}
+@media(max-width:700px){.unph ul{grid-template-columns:1fr}}
+.unph li span{display:block;margin-top:8px;font:500 20px/1.1 "Caveat",cursive;color:var(--soft)}
+</style>
+<section class="awards" id="awards" aria-labelledby="h-aw">
+  <div class="head"><h2 id="h-aw">The awards</h2>
+  <p>Every year we ask the community one question: who has been quietly doing good? Then we thank them in public, with a certificate, a trophy and an evening among family and friends.</p></div>
+<style>
+.plaques{background:#2a2320;padding:clamp(56px,8vw,110px) max(4vw,18px);display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:clamp(24px,4vw,56px)}
+.plate{width:min(100%,460px);padding:clamp(24px,3.4vw,40px) clamp(22px,3.6vw,44px);border-radius:5px;background:linear-gradient(135deg,#8a6a2c 0%,#e6c878 22%,#b8913e 45%,#f1d892 62%,#a5802f 85%,#d4b061 100%);box-shadow:inset 0 0 0 2px rgba(255,240,200,.5),inset 0 0 0 8px rgba(90,60,20,.35),0 22px 40px -18px rgba(0,0,0,.75);color:#3a2a10;text-align:center;position:relative}
+.plate::before,.plate::after{content:"";position:absolute;top:12px;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c8,#8a6a2c)}
+.plate::before{left:12px}.plate::after{right:12px}
+.plate h3{font:700 clamp(19px,2vw,24px)/1.15 "Alegreya",serif;text-shadow:0 1px 0 rgba(255,240,200,.6)}
+.plate .yr{display:block;font:500 clamp(15px,1.5vw,17px)/1.3 "Alegreya",serif;font-style:italic;margin:6px 0 14px;opacity:.85}
+.plate ul{list-style:none;margin:0;padding:0;font:500 clamp(15px,1.6vw,17px)/1.9 "Alegreya",serif;text-shadow:0 1px 0 rgba(255,240,200,.55)}
+.plate b{font-weight:400;font-style:italic;opacity:.8}
+.plaques .note{flex-basis:100%;text-align:center;margin:0 auto;color:#bfb2a0}
+</style>
+<div class="plaques" aria-label="Honours by year">
+  <div class="plate"><h3>Appreciation Awards</h3><span class="yr">2025 · Calgary</span><ul><li>Community service of the year</li><li>Author of the year</li><li>Best service of the year</li><li>Best volunteer service</li><li>Great family of the year <b>USA</b></li><li>Great brother of the year <b>Ethiopia</b></li></ul></div>
+  <div class="plate"><h3>Appreciation Awards</h3><span class="yr">2022 · Addis Ababa</span><ul><li>Appreciation awards and special praise</li></ul></div>
+  <p class="note">Mesfin to confirm which honours belong to which year and city, and add other years</p>
+</div>
+  <div class="unph">
+    <h3>The unphotographed</h3>
+    <p>Some of the best things people do are never photographed. These are the people we look for.</p>
+    <ul>
+      <li>A neighbour who shovels every driveway on the street, all winter long.<span>No photo was taken.</span></li>
+      <li>A nurse who stays an hour after her shift so a stranger isn't alone.<span>No photo was taken.</span></li>
+      <li>A newcomer who translates letters for every family on her floor.<span>No photo was taken.</span></li>
+      <li>A taxi driver who never charges the old man going to the hospital.<span>No photo was taken.</span></li>
+    </ul>
+    <p class="note">Made-up examples to show the idea; Mesfin can swap in real stories, without names</p>
+  </div>
 </section>
+<style>
+.evening{padding:0 0 clamp(40px,6vw,80px)}
+.upcoming{max-width:1180px;margin:0 auto;padding:clamp(64px,9vw,120px) max(4vw,18px) clamp(56px,8vw,100px)}
+.upcoming h2{font-size:clamp(42px,6vw,76px);margin-bottom:20px}
+.upcoming .next{font-size:19px;border-left:3px solid #F9C11F;padding-left:20px}.upcoming .next b{display:block;font:600 27px/1.2 "Caveat",cursive;color:var(--red)}
+.upcoming .when{display:block;font:500 clamp(22px,2.4vw,28px)/1.3 "Alegreya",serif;margin:4px 0 6px}
+.upcoming .next a{text-underline-offset:5px;text-decoration-thickness:1.5px}
+.scene{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:end;margin-bottom:clamp(64px,10vw,150px)}
+.scene>*{grid-row:1}
+.scene figure{margin:0}
+.scene img{width:100%;height:100%;object-fit:cover}
+.scene h2{position:relative;z-index:2;font-size:clamp(46px,7.6vw,112px);line-height:.92;letter-spacing:-.02em}
+.s1 figure{grid-column:1/9;height:min(80vh,760px)}.s1 h2{grid-column:9/13;margin:0 max(4vw,18px) 6% 0}
+.s2 figure{grid-column:4/13;height:min(78vh,720px)}.s2 h2{grid-column:1/6;align-self:start;margin:6% 0 0 max(4vw,18px)}
+.s3 figure{grid-column:2/7;height:min(92vh,880px)}.s3 h2{grid-column:7/13;align-self:start;margin:10% max(4vw,18px) 0 0}
+.s3 .second{grid-column:8/13;align-self:end;height:auto;margin:0 max(4vw,18px) -8% 0;aspect-ratio:16/10;z-index:1;box-shadow:0 30px 60px -28px rgba(0,0,0,.5)}
+.s4 figure{grid-column:1/13;height:min(74vh,700px)}.s4 h2{position:absolute;left:max(4vw,18px);bottom:7%;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.55)}
+@media(max-width:760px){.scene{display:block;margin-bottom:64px}.scene figure{height:auto!important}.s1 figure img,.s2 figure img{height:auto;aspect-ratio:3/4}.s3 figure img{height:auto;aspect-ratio:9/14}.s4 figure img{height:auto;aspect-ratio:16/10}.scene h2{font-size:clamp(40px,11vw,60px)}.scene h2{margin:-.5em 18px 0!important}.s3 .second{display:none}.s4 h2{position:absolute!important;margin:0!important;bottom:22px}}
+</style>
+<section class="evening" id="events" aria-labelledby="h-ev">
+<div class="upcoming"><h2 id="h-ev">Coming up</h2>
+      <p class="next"><b>Next award evening</b><span class="when">Saturday, June 12, 2027 · 6:00 pm · Calgary</span>Everyone is welcome.<br><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ECMCA%20Appreciation%20Awards&amp;dates=20270613T000000Z/20270613T040000Z&amp;location=Calgary%2C%20Alberta" rel="noopener">Add to my calendar</a> · <a href="https://wa.me/15877182244?text=Hello%2C%20I%20would%20like%20to%20attend%20the%20ECMCA%20Appreciation%20Awards." rel="noopener">I'd like to attend</a></p>
+      <p class="note">Sample date, to show how upcoming events will look</p>
+</div>
+
+  <div class="scene s1"><figure class="fall rise"><img src="img/guests.jpg" alt="Guests of many ages and cultures at round tables dressed in white" loading="lazy" width="1000" height="1333"></figure><h2>Our gatherings</h2></div>
+  <div class="scene s2"><figure class="fall rise"><img src="img/trophy-grey.jpg" alt="A man holds his trophy and speaks while the presenter stands beside him" loading="lazy" width="900" height="1200" style="object-position:50% 30%"></figure><h2>Their moment</h2></div>
+  <div class="scene s3"><figure class="fall rise"><img src="img/hug-stage.jpg" alt="An honouree embraces a guest moments after receiving her award" loading="lazy" width="900" height="1600"></figure><h2>Moments of thanks</h2><figure class="second rise"><img src="img/hug-certificate.jpg" alt="An honouree holding his certificate embraces the presenter" loading="lazy" width="1400" height="788"></figure></div>
+  <div class="scene s4"><figure class="fall rise"><img src="img/honouree-cape.jpg" alt="An honouree in an embroidered cape, surrounded by family and friends" loading="lazy" width="1400" height="788" style="object-position:50% 35%"></figure><h2>Our community</h2></div>
+</section>
+<section class="gallery" id="gallery" aria-labelledby="h-gal">
+  <div class="head"><h2 id="h-gal">Gallery</h2><button class="watch" type="button" id="watch">View as a slideshow</button></div>
+  <div class="album" id="album" aria-live="polite"></div>
+  <nav class="pages" id="pages" aria-label="Album pages"></nav>
+  <p class="note" style="margin:16px auto 0;max-width:1180px">Before going live: who's in each photo, and their OK. Originals from Mesfin's phone will replace the screenshots</p>
+</section>
+<div class="proj" id="proj" role="dialog" aria-modal="true" aria-label="Slideshow"><button class="x" id="px" aria-label="Close slideshow">&times;</button><div class="fall"><img id="pimg" alt=""></div><div class="bar"><button id="pp" aria-label="Previous photo">&larr;</button><span id="pcap"></span><button id="pn" aria-label="Next photo">&rarr;</button></div></div>
+<div class="ribbon" role="presentation"></div>
+
 
 <style>
 .notice{background:#F9C11F;color:#3A2C15;padding:clamp(64px,9vw,120px) max(4vw,18px)}
@@ -223,8 +280,6 @@ p{margin:0 0 1em;max-width:58ch}a{color:inherit}
     <div>
       <h2 id="h-not">Nominate someone</h2>
       <p>Do you know someone who deserves a thank you? Tell us about them.</p>
-      <p class="next"><b>Next award evening</b>Saturday, June 12, 2027 · 6:00 pm · Calgary. Everyone is welcome.<br><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ECMCA%20Appreciation%20Awards&amp;dates=20270613T000000Z/20270613T040000Z&amp;location=Calgary%2C%20Alberta" rel="noopener">Add to my calendar</a> · <a href="https://wa.me/15877182244?text=Hello%2C%20I%20would%20like%20to%20attend%20the%20ECMCA%20Appreciation%20Awards." rel="noopener">I'd like to attend</a></p>
-      <p class="note" style="color:#6b5320">Sample date, to show how upcoming events will look</p>
     </div>
     <form class="letter" id="letter" novalidate>
       <p>Dear ECMCA,</p>
@@ -249,7 +304,9 @@ p{margin:0 0 1em;max-width:58ch}a{color:inherit}
 .back .whisper{font:500 26px/1.3 "Caveat",cursive;color:#FFD98A;margin:36px auto 8px}
 .back small{font-size:14px}
 </style>
-<footer class="back">
+<style>.tongues{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;max-width:760px;margin:0 auto 40px;font:italic 400 clamp(19px,2vw,23px)/1.5 "Alegreya",serif;color:#E9DCC2}.tongues .am{font-style:normal;font-size:.9em;color:#FFD98A}.tongues span{white-space:nowrap}</style>
+<footer class="back" id="contact">
+  <p class="tongues" aria-label="Thank you, in many languages"><span>Thank you</span><span>Merci</span><span>Asante</span><span class="am" lang="am">አመሰግናለሁ</span><span>Gracias</span><span>Shukran</span><span>Salamat</span><span>Dziękuję</span><span>Obrigado</span><span>Dhanyavaad</span><span>Ngiyabonga</span><span>Grazie</span><span>Xièxie</span></p>
   <svg role="img" aria-label="ECMCA seal"><use href="#mD"/></svg>
   <h2>Ethio-Canadian Multicultural Association</h2>
   <div class="am" lang="am">ኢትዮ-ካናዳ መልቲካልቸራል ማህበር</div>
@@ -297,6 +354,18 @@ A.addEventListener('click',e=>{const b=e.target.closest('.ph');if(!b)return;open
 $('#px').addEventListener('click',close);$('#pp').addEventListener('click',()=>{show(at-1);auto()});$('#pn').addEventListener('click',()=>{show(at+1);auto()});
 addEventListener('keydown',e=>{if(!proj.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight'){show(at+1);auto()}if(e.key==='ArrowLeft'){show(at-1);auto()}});
 
+/* tabs: underline the section you are in */
+const tabs=$$('.tabs nav a'),secs=tabs.map(a=>$(a.getAttribute('href')));const top=$('#top');
+if('IntersectionObserver' in window){const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){const i=secs.indexOf(x.target);if(i<0&&x.target!==top)return;tabs.forEach((a,j)=>a.setAttribute('aria-current',i===j));const a=tabs[i];a&&a.parentNode.scrollTo({left:a.offsetLeft-40,behavior:'smooth'})}}),{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>s&&so.observe(s));so.observe(top)}
+/* a thank-you link for an honouree or nominee: ?for=Name */
+const Q=new URLSearchParams(location.search),fn=(Q.get('for')||'').trim().slice(0,40);
+if(fn){const h=$('#h1');h.textContent=fn+', thank you for ';const em=document.createElement('em');em.textContent='the good you do.';h.append(em);document.title=fn+', thank you · ECMCA'}
+if(Q.has('pocket')){$('#pocket').hidden=false;let link='';
+  $('#pkf').addEventListener('submit',e=>{e.preventDefault();const n=$('#pkn').value.trim();if(!n){$('#pkn').focus();return}
+    link=location.origin+location.pathname+'?for='+encodeURIComponent(n);const o=$('#pkout');o.textContent=link+' ';
+    const wa=document.createElement('a');wa.className='b';wa.href='https://wa.me/?text='+encodeURIComponent(n+', thank you for the good you do. '+link);wa.textContent='Send on WhatsApp';wa.rel='noopener';
+    const cp=document.createElement('button');cp.type='button';cp.textContent='Copy the link';cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(link);cp.textContent='Copied'}catch(_){cp.textContent='Select the link and copy it'}});
+    o.append(document.createElement('br'),wa,cp)})}
 /* pencil notes */
 const pen=$('#pencil');if(!/notes/.test(location.search))pen.hidden=true;let on=false;try{if(localStorage.getItem('ecmca-notes')==='on')on=true}catch(e){}
 const notes=()=>{document.body.classList.toggle('notes',on);pen.textContent=on?'Hide pencil notes':'Show pencil notes';pen.setAttribute('aria-pressed',on)};notes();
@@ -315,11 +384,9 @@ $('#copy').addEventListener('click',async()=>{const t=L.dataset.text||'';let ok=
   $('#copied').textContent=ok?'Copied.':'Copy did not work here. Select the text and copy it by hand.'});
 }
 </script>
-<style>.drafts{position:fixed;left:12px;bottom:12px;z-index:45;display:flex;align-items:center;gap:2px;padding:4px 6px 4px 14px;border-radius:999px;background:rgba(20,17,20,.86);color:#F2EEE8;font:500 15px "Alegreya",serif;box-shadow:0 6px 20px rgba(0,0,0,.25);backdrop-filter:blur(6px)}
-.drafts a,.drafts button{display:grid;place-items:center;min-width:38px;height:38px;border-radius:999px;color:#F2EEE8;text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;padding:0 8px}
-.drafts a[aria-current]{background:#F9C11F;color:#3A2C15;font-weight:700}
-.drafts button[aria-pressed=true]{background:#F2EEE8;color:#141114}
-.drafts .dsep{width:1px;height:22px;background:#5a5056;margin:0 4px}</style>
-<nav class="drafts" aria-label="Drafts"><span>Draft</span><a href="" aria-current="page" title="The first draft">1</a><a href="2/" title="The festival">2</a><a href="3/" title="The letter">3</a><a href="4/" title="The hall of honour">4</a><a href="5/" title="The show">5</a></nav>
+<style>.drafts{position:fixed;left:12px;bottom:12px;z-index:45;display:flex;align-items:center;gap:2px;padding:4px 6px 4px 14px;border-radius:999px;background:rgba(20,17,20,.86);color:#F2EEE8;font:500 15px "Alegreya",Georgia,serif;box-shadow:0 6px 20px rgba(0,0,0,.25);backdrop-filter:blur(6px)}
+.drafts a{display:grid;place-items:center;min-width:38px;height:38px;border-radius:999px;color:#F2EEE8;text-decoration:none;padding:0 8px}
+.drafts a[aria-current]{background:#F9C11F;color:#3A2C15;font-weight:700}</style>
+<nav class="drafts" aria-label="Drafts"><span>Draft</span><a href="" aria-current="page" title="The first draft">1</a><a href="2/" title="The annual">2</a><a href="3/" title="The invitation">3</a></nav>
 </body>
 </html>

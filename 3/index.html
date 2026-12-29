@@ -4,302 +4,252 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ethio-Canadian Multicultural Association · Draft 3</title>
+<meta name="description" content="We are a Calgary association that looks for people who quietly do good, in every community, and thanks them in public. The International Appreciation Award, Calgary.">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Nothing+You+Could+Do&family=Abyssinica+SIL&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Abyssinica+SIL&display=swap">
 <style>
-/* VOICE: one letter from Mesfin to the reader, first person, plain and warm.
-   IDEA: the paper invitation he has mailed for ten years, now a letter you scroll.
-   PICTURE: photos as perforated postage stamps, ink postmarks that stamp as you read.
-   COLOUR and TYPE: writing paper on a desk, typewriter ink, postmark red; Courier Prime with one handwriting.
-   LAYOUT: a single centred letter; stamps in the margins; a stamp sheet; a postcard; a P.S. */
-:root{--desk:#d8d2c7;--paper:#fffefb;--ink:#1f1b16;--soft:#5d554b;--red:#B3261E;--stampbg:#f3ecdc}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--desk);color:var(--ink);font:17px/1.75 "Courier Prime",ui-monospace,monospace;overflow-x:clip}
-img{display:block;max-width:100%;height:auto}
-h1,h2,h3{font-weight:700;margin:0;line-height:1.3}
-p{margin:0 0 1.1em}
-a{color:inherit}
-.am{font-family:"Abyssinica SIL",serif}
-.hand{font-family:"Nothing You Could Do",cursive}
-:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.pm{opacity:.85!important;transform:rotate(var(--rot,-12deg))!important}}
-</style>
-<style>
-.vb{font:400 clamp(34px,5vw,46px)/1 "Nothing You Could Do",cursive;color:#B3261E;margin:0 0 14px;transform:rotate(-2deg);display:inline-block}
-.unph{list-style:none;margin:10px 0 0;padding:0}
-.unph li{padding:18px 0;border-bottom:1px dashed #cfc6b5;font-size:18px}
-.unph li span{display:block;font-size:14px;color:#8a8073;font-style:italic;margin-top:4px}
-.pairs{display:grid;gap:26px;margin-top:34px}
-.pair{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:16px;align-items:center}
-.pair figure{margin:0}.pair img{width:100%;object-fit:cover}
-.pair .ph img{aspect-ratio:4/5;padding:8px;background:#fff;box-shadow:0 8px 16px -8px rgba(60,40,10,.35);transform:rotate(-1.5deg)}
-.pair .ce img{aspect-ratio:1/1;padding:8px 8px 26px;background:#fff;box-shadow:0 8px 16px -8px rgba(60,40,10,.35);transform:rotate(2deg)}
-.pair figcaption{font:22px "Nothing You Could Do",cursive;text-align:center;margin-top:6px}
-.tongues{display:flex;flex-wrap:wrap;gap:14px 10px;justify-content:center;margin:6px 0 26px}
-.tg{width:112px;height:112px;padding:0 10px;border-radius:50%;border:2.5px solid #B3261E;outline:1.5px solid #B3261E;outline-offset:-9px;display:grid;place-content:center;text-align:center;color:#B3261E;transform:rotate(var(--r));font:700 var(--fs,15px)/1.15 "Courier Prime",monospace;opacity:.88}
-.tg small{display:block;font-size:10px;font-weight:400;margin-top:3px}
-.tg .am{font-family:"Abyssinica SIL",serif;font-size:14px}
-.to{font-size:15px;color:#5d554b;margin:-6px 0 18px}.to b{color:#1f1b16}
-.pocket{display:none}.pocket.on{display:block}
-.pocket label{display:grid;gap:4px;font-weight:700;font-size:15px}
-.pocket input{font:17px "Courier Prime",monospace;padding:10px 2px;border:0;border-bottom:1.5px solid #1f1b16;background:transparent;width:100%}
-.pocket .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.pocket button,.pocket a{display:inline-flex;align-items:center;min-height:46px;padding:0 16px;border:1.5px solid #1f1b16;background:none;font:700 15px "Courier Prime",monospace;cursor:pointer;text-decoration:none;color:#1f1b16}
-.pocket button.solid{background:#1f1b16;color:#fffefb}
-@media(max-width:620px){.pair{grid-template-columns:1fr 1fr}.tongues{gap:8px 4px}.tg{width:84px;height:84px;padding:0 6px;font-size:calc(var(--fs,15px)*.8);outline-offset:-7px}.tg small{font-size:9px}.tg .am{font-size:11px}}
-[hidden]{display:none!important}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}img{display:block;max-width:100%;height:auto}
+section[id]{scroll-margin-top:60px}[hidden]{display:none!important}
+.am{font-family:"Abyssinica SIL","Noto Serif Ethiopic",serif}
+.soft img{transition:opacity 1.4s ease,transform 1.8s cubic-bezier(.2,.6,.2,1)}.soft:not(.in) img{opacity:0;transform:translateY(14px)}
+.ph{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:70;background:rgba(14,11,9,.94);display:flex;align-items:center;justify-content:center;padding:56px 12px 70px}
+.lb img{max-height:calc(100svh - 130px);max-width:100%;object-fit:contain}
+.lb .bar{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;align-items:center;gap:16px;color:#d8d0c5;font-size:16px}
+.lb button{width:48px;height:48px;border:0;background:none;color:#f1ebe2;font-size:26px;cursor:pointer}.lb .x{position:absolute;top:6px;right:8px}
+.pocket{padding:26px max(4vw,18px)}.pocket .in{max-width:760px;margin:0 auto}.pocket form{display:flex;flex-wrap:wrap;gap:10px}.pocket input{flex:1 1 220px;font:inherit;padding:10px 12px;border:1px solid #c9b98a;background:#fff}.pocket #pkout{margin-top:10px;word-break:break-all}
+:focus-visible{outline:2px solid #B3261E;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.soft:not(.in) img{opacity:1;transform:none}}
+
+/* IDEA: the printed invitation Mesfin has sent for ten years, as a website. Centred, unhurried, cream card, gold lines, one red thread. */
+.x{}:root{--tibeb:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='32'%3E%3Crect y='3' width='48' height='26' fill='%238E1F1A'/%3E%3Crect y='5.5' width='48' height='1.2' fill='%23F5D878'/%3E%3Crect y='25.3' width='48' height='1.2' fill='%23F5D878'/%3E%3Cpolygon points='24,9.5 30.5,16 24,22.5 17.5,16' fill='none' stroke='%23F5D878' stroke-width='1.5'/%3E%3Cpolygon points='24,13.2 26.8,16 24,18.8 21.2,16' fill='%23F9C11F'/%3E%3Crect x='5' y='14.8' width='6' height='2.4' fill='%23F5D878'/%3E%3Crect x='6.8' y='13' width='2.4' height='6' fill='%23F5D878'/%3E%3Crect x='37' y='14.8' width='6' height='2.4' fill='%23F5D878'/%3E%3Crect x='38.8' y='13' width='2.4' height='6' fill='%23F5D878'/%3E%3Crect x='0' y='3' width='48' height='1.2' fill='%23A67429'/%3E%3Crect x='0' y='27.8' width='48' height='1.2' fill='%23A67429'/%3E%3C/svg%3E");--cream:#F7F1E3;--card:#FFFCF4;--ink:#3A2C15;--soft:#76664D;--gold:#A67429;--red:#8E1F1A;--mari:#F9C11F;--line:#DCCDAA}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 20px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip;text-align:center}
+h1,h2,h3{font-weight:500;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0 auto 1em;max-width:52ch}a{color:inherit}
+.sc{font-variant:small-caps;letter-spacing:.14em;text-transform:lowercase;font-size:17px;color:#8A5F1F}
+.thread{height:8px;background:var(--tibeb) repeat-x center/24px 16px}
+.tabs{position:sticky;top:0;z-index:50;background:rgba(247,241,227,.95);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tabs .in{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:6px;padding:4px 12px}
+.tabs .brand{flex:none;display:grid}.tabs .brand svg{width:30px;height:30px}
+.tabs nav{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}.tabs nav::-webkit-scrollbar{display:none}
+.tabs nav a{display:block;white-space:nowrap;padding:13px clamp(10px,2vw,20px) 11px;text-decoration:none;font-variant:small-caps;text-transform:lowercase;letter-spacing:.12em;font-size:18px;color:var(--soft);border-bottom:2px solid transparent}
+.tabs nav a:hover{color:var(--ink)}.tabs nav a[aria-current=true]{color:var(--red);border-bottom-color:var(--gold)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border:1px solid var(--red);background:var(--red);color:#FFF7E6;text-decoration:none;font:500 18px "EB Garamond",serif;letter-spacing:.04em;cursor:pointer}
+.btn:hover{background:#741814}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);margin:0 auto 18px}.orn::before,.orn::after{content:"";width:56px;height:1px;background:var(--gold)}
+.orn svg{width:12px;height:12px}
+section.part{padding:clamp(72px,10vw,130px) max(5vw,18px)}
+section.part>h2,.part .h{font-size:clamp(38px,5vw,60px);font-style:italic;font-weight:400;margin-bottom:16px}
+.arch{margin:0 auto;padding:10px;border:1px solid var(--gold);border-radius:999px 999px 6px 6px;background:var(--card);box-shadow:0 0 0 6px var(--cream),0 0 0 7px var(--line)}
+.arch img{width:100%;border-radius:999px 999px 2px 2px;object-fit:cover}
+figcaption{font-style:italic;color:var(--soft);font-size:17px;margin-top:14px}
+/* cover */
+.cover{padding:clamp(48px,7vw,90px) max(5vw,18px) clamp(64px,9vw,110px)}
+.cover>svg{width:78px;height:78px;margin:0 auto 18px;display:block}
+.cover h1{font-size:clamp(48px,7.4vw,98px);font-weight:400;line-height:1;margin:14px auto 0;max-width:14ch}
+.cover h1 em{color:var(--red)}
+.cover .am{font-size:clamp(18px,2vw,22px);color:var(--soft);margin:20px auto 8px}
+.cover .what{font-size:clamp(21px,2.1vw,25px);line-height:1.5;max-width:36ch;margin:22px auto 30px}
+.cover .arch{width:min(100%,520px);margin-top:clamp(48px,7vw,80px)}.cover .arch img{aspect-ratio:4/5;object-position:50% 35%}
+/* about */
+.about{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.motto{font-size:clamp(28px,3.4vw,42px);font-style:italic;line-height:1.3;max-width:26ch;margin:0 auto 14px}
+.motto+.am{color:var(--soft);font-size:17px;max-width:48ch}
+.about .arch{width:min(100%,360px);margin-top:clamp(40px,6vw,64px)}.about .arch img{aspect-ratio:3/4;object-position:50% 18%}
+.about .nm{font-size:26px;margin-top:16px}.about .rl{font-style:italic;color:var(--soft)}
+.stanzas{max-width:640px;margin:clamp(40px,6vw,64px) auto 0}
+.stanzas h3{margin:34px 0 6px}.stanzas h3:first-child{margin-top:0}
+.stanzas p{font-size:21px}
+.board{max-width:640px;margin:clamp(48px,7vw,80px) auto 0}.board img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%;border:1px solid var(--line);padding:8px;background:#fff}
+/* awards */
+.lead{font-size:clamp(21px,2.2vw,25px);line-height:1.5;max-width:40ch}
+.prog{max-width:560px;margin:clamp(40px,6vw,64px) auto 0;background:var(--card);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-9px;padding:clamp(32px,5vw,52px) clamp(22px,4vw,48px)}
+.prog h3{font-size:30px;font-weight:400}.prog h3+.sc{display:block;margin:2px 0 16px}
+.prog ul{list-style:none;margin:0 0 28px;padding:0}.prog ul:last-child{margin-bottom:0}
+.prog li{padding:9px 0;border-bottom:1px solid var(--line);font-size:20px}.prog li:last-child{border-bottom:0}
+.prog li i{color:var(--soft)}
+.unph{max-width:680px;margin:clamp(64px,9vw,110px) auto 0}
+.unph h3{font-size:clamp(30px,3.4vw,40px);font-style:italic;font-weight:400}
+.unph>p{color:var(--soft)}
+.unph ul{list-style:none;margin:26px 0 0;padding:0}
+.unph li{font-size:22px;line-height:1.45;padding:20px 0}
+.unph li span{display:block;font-size:16px;font-style:italic;color:var(--soft);margin-top:4px}
+.unph li+li{border-top:1px solid var(--line)}
+/* events */
+.events{background:var(--red);color:#F7EBD3}
+.events .sc{color:#E7C987}.events .inv .sc{color:#8A5F1F}
+.inv{max-width:620px;margin:0 auto;background:var(--card);color:var(--ink);padding:clamp(36px,6vw,64px) clamp(22px,5vw,56px);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-10px}
+.inv .h{font-size:clamp(32px,4vw,46px)}
+.inv .when{font-size:clamp(22px,2.4vw,28px);line-height:1.45;margin:18px auto}
+.inv .links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin-top:22px}.inv .links a{font-style:italic}
+.inv .samp{font-size:15px;color:var(--soft);font-style:italic;margin:20px auto 0}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);max-width:1080px;margin:clamp(56px,8vw,90px) auto 0}
+.trio .arch{width:100%;background:#7a1a16;border-color:#E7C987;box-shadow:none;padding:8px}.trio .arch img{aspect-ratio:3/4}
+.trio figcaption{color:#E7C987}
+/* gallery */
+.filt{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;margin:8px auto 30px;max-width:900px}
+.filt button{min-height:44px;border:0;background:none;font:400 19px "EB Garamond",serif;font-style:italic;color:var(--soft);cursor:pointer;border-bottom:1px solid transparent;padding:0 2px}
+.filt button[aria-pressed=true]{color:var(--red);border-bottom-color:var(--gold)}
+.grid-ph{max-width:1100px;margin:0 auto;columns:4 220px;column-gap:16px}
+.grid-ph .ph{break-inside:avoid;margin-bottom:16px;background:#fff;padding:7px;border:1px solid var(--line)}
+.grid-ph img{width:100%}
+/* nominate */
+.notice{background:var(--card);border-top:1px solid var(--line)}
+.nom{max-width:560px;margin:30px auto 0;text-align:left;display:grid;gap:22px}
+.nom label{display:grid;gap:2px;font-variant:small-caps;text-transform:lowercase;letter-spacing:.12em;font-size:16px;color:#8A5F1F}
+.nom input,.nom textarea{font:400 21px/1.5 "EB Garamond",serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--gold);padding:6px 2px;border-radius:0;resize:vertical}
+.nom input:focus,.nom textarea:focus{outline:none;border-bottom-color:var(--red);background:rgba(249,193,31,.08)}
+.nom .two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.nom .btn{justify-self:center}
+.nom .out{text-align:center}.nom .out .link{background:none;border:0;font:italic 19px "EB Garamond",serif;text-decoration:underline;cursor:pointer;color:var(--red);margin-left:14px}
+.nom .out p{font-size:16px;color:var(--soft);font-style:italic;margin-top:10px}
+/* back */
+.back{padding:clamp(56px,8vw,96px) max(5vw,18px) 30px}
+.tongues{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;font-style:italic;font-size:clamp(21px,2.2vw,26px);max-width:760px;margin:0 auto 44px;color:var(--red)}
+.tongues .am{font-style:normal;font-size:.88em}
+.back svg{width:60px;height:60px;margin:0 auto 10px;display:block}
+.back .info{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;font-size:18px;margin-top:16px}
+.back .land{font-size:15px;line-height:1.55;max-width:64ch;color:var(--soft);margin-top:30px}
+.back small{display:block;margin-top:18px;font-size:15px;color:var(--soft)}
+.pocket{background:#FFF4CF}.pocket h2{font-size:30px;font-style:italic;font-weight:400}.pocket form{justify-content:center}.pocket .b,.pocket #pkout button{display:inline-flex;align-items:center;min-height:44px;margin:10px 6px 0;padding:0 18px;background:var(--red);color:#fff;border:0;text-decoration:none;font:500 17px "EB Garamond",serif;cursor:pointer}
+@media(max-width:760px){.tabs .brand{display:none}.tabs nav a{padding:13px 9px 11px;font-size:16px;letter-spacing:.06em}.trio{grid-template-columns:1fr;max-width:340px}.nom .two{grid-template-columns:1fr}.grid-ph{columns:2;column-gap:8px}.grid-ph .ph{margin-bottom:8px;padding:4px}}
+
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mD" viewBox="0 0 120 120"><path d="M114.3 60.0 L115.2 61.9 L114.9 63.8 L114.0 65.7 L113.0 67.4 L112.5 69.3 L112.7 71.2 L112.9 73.2 L112.6 75.1 L111.2 76.6 L108.9 77.8 L106.2 78.7 L104.0 79.6 L102.7 80.8 L102.4 82.6 L102.6 84.6 L102.5 86.5 L101.7 88.1 L100.4 89.4 L99.0 90.5 L98.1 92.0 L97.8 94.0 L98.0 96.7 L98.0 99.4 L97.4 101.6 L96.0 102.9 L93.8 103.3 L91.5 103.3 L89.4 103.5 L87.7 104.4 L86.4 105.7 L85.0 107.0 L83.2 107.7 L81.2 107.5 L78.9 106.8 L76.8 106.2 L75.1 106.4 L73.7 107.8 L72.4 109.8 L71.0 111.9 L69.4 113.2 L67.5 113.5 L65.6 113.1 L63.7 112.6 L61.8 112.6 L60.0 113.3 L58.1 114.2 L56.2 114.6 L54.3 114.0 L52.7 112.2 L51.2 109.8 L49.9 107.7 L48.4 106.5 L46.7 106.4 L44.8 106.8 L42.9 107.0 L41.2 106.6 L39.7 105.6 L38.4 104.4 L36.8 103.6 L34.8 103.7 L32.2 104.5 L29.5 105.2 L27.0 105.4 L25.3 104.4 L24.2 102.6 L23.6 100.4 L22.9 98.4 L21.7 96.9 L20.2 95.8 L18.7 94.7 L17.6 93.1 L17.4 90.9 L17.8 88.4 L18.3 86.1 L18.1 84.2 L16.9 82.9 L14.9 82.0 L12.8 81.0 L11.1 79.7 L10.4 78.1 L10.3 76.2 L10.3 74.3 L9.7 72.5 L8.5 70.9 L6.9 69.4 L5.7 67.6 L5.6 65.7 L6.7 63.7 L8.5 61.8 L10.3 60.0 L11.2 58.3 L11.2 56.6 L10.5 54.8 L10.0 53.0 L10.1 51.2 L10.9 49.6 L12.0 48.0 L12.6 46.4 L12.3 44.5 L11.2 42.2 L9.8 39.7 L9.0 37.3 L9.3 35.3 L10.6 33.7 L12.5 32.6 L14.3 31.4 L15.5 30.0 L16.3 28.2 L17.1 26.5 L18.4 25.1 L20.5 24.5 L23.2 24.4 L25.8 24.6 L27.9 24.3 L29.1 23.2 L29.8 21.3 L30.3 19.1 L31.2 17.3 L32.6 16.2 L34.4 15.6 L36.1 15.1 L37.7 14.2 L38.9 12.5 L40.0 10.4 L41.3 8.5 L43.0 7.5 L45.0 7.8 L47.3 8.9 L49.4 10.1 L51.3 10.8 L53.0 10.5 L54.7 9.6 L56.4 8.8 L58.2 8.7 L60.0 9.3 L61.7 10.3 L63.4 10.9 L65.2 10.5 L67.1 9.2 L69.3 7.4 L71.5 6.0 L73.6 5.6 L75.4 6.4 L76.9 7.9 L78.5 9.3 L80.1 10.2 L82.0 10.6 L84.0 10.9 L85.6 11.8 L86.8 13.7 L87.3 16.3 L87.6 19.0 L88.2 21.2 L89.3 22.5 L91.1 23.0 L93.2 23.1 L95.1 23.6 L96.6 24.7 L97.5 26.2 L98.3 27.8 L99.6 29.1 L101.6 29.8 L104.1 30.3 L106.5 31.0 L108.2 32.2 L108.7 34.1 L108.4 36.4 L107.8 38.7 L107.5 40.8 L108.1 42.5 L109.2 44.0 L110.2 45.6 L110.6 47.4 L110.2 49.3 L109.3 51.3 L108.7 53.2 L109.0 54.8 L110.4 56.5 L112.4 58.2 L114.3 60.0Z" fill="#A51E2B"/><path d="M114.3 60.0 L115.2 61.9 L114.9 63.8 L114.0 65.7 L113.0 67.4 L112.5 69.3 L112.7 71.2 L112.9 73.2 L112.6 75.1 L111.2 76.6 L108.9 77.8 L106.2 78.7 L104.0 79.6 L102.7 80.8 L102.4 82.6 L102.6 84.6 L102.5 86.5 L101.7 88.1 L100.4 89.4 L99.0 90.5 L98.1 92.0 L97.8 94.0 L98.0 96.7 L98.0 99.4 L97.4 101.6 L96.0 102.9 L93.8 103.3 L91.5 103.3 L89.4 103.5 L87.7 104.4 L86.4 105.7 L85.0 107.0 L83.2 107.7 L81.2 107.5 L78.9 106.8 L76.8 106.2 L75.1 106.4 L73.7 107.8 L72.4 109.8 L71.0 111.9 L69.4 113.2 L67.5 113.5 L65.6 113.1 L63.7 112.6 L61.8 112.6 L60.0 113.3 L58.1 114.2 L56.2 114.6 L54.3 114.0 L52.7 112.2 L51.2 109.8 L49.9 107.7 L48.4 106.5 L46.7 106.4 L44.8 106.8 L42.9 107.0 L41.2 106.6 L39.7 105.6 L38.4 104.4 L36.8 103.6 L34.8 103.7 L32.2 104.5 L29.5 105.2 L27.0 105.4 L25.3 104.4 L24.2 102.6 L23.6 100.4 L22.9 98.4 L21.7 96.9 L20.2 95.8 L18.7 94.7 L17.6 93.1 L17.4 90.9 L17.8 88.4 L18.3 86.1 L18.1 84.2 L16.9 82.9 L14.9 82.0 L12.8 81.0 L11.1 79.7 L10.4 78.1 L10.3 76.2 L10.3 74.3 L9.7 72.5 L8.5 70.9 L6.9 69.4 L5.7 67.6 L5.6 65.7 L6.7 63.7 L8.5 61.8 L10.3 60.0 L11.2 58.3 L11.2 56.6 L10.5 54.8 L10.0 53.0 L10.1 51.2 L10.9 49.6 L12.0 48.0 L12.6 46.4 L12.3 44.5 L11.2 42.2 L9.8 39.7 L9.0 37.3 L9.3 35.3 L10.6 33.7 L12.5 32.6 L14.3 31.4 L15.5 30.0 L16.3 28.2 L17.1 26.5 L18.4 25.1 L20.5 24.5 L23.2 24.4 L25.8 24.6 L27.9 24.3 L29.1 23.2 L29.8 21.3 L30.3 19.1 L31.2 17.3 L32.6 16.2 L34.4 15.6 L36.1 15.1 L37.7 14.2 L38.9 12.5 L40.0 10.4 L41.3 8.5 L43.0 7.5 L45.0 7.8 L47.3 8.9 L49.4 10.1 L51.3 10.8 L53.0 10.5 L54.7 9.6 L56.4 8.8 L58.2 8.7 L60.0 9.3 L61.7 10.3 L63.4 10.9 L65.2 10.5 L67.1 9.2 L69.3 7.4 L71.5 6.0 L73.6 5.6 L75.4 6.4 L76.9 7.9 L78.5 9.3 L80.1 10.2 L82.0 10.6 L84.0 10.9 L85.6 11.8 L86.8 13.7 L87.3 16.3 L87.6 19.0 L88.2 21.2 L89.3 22.5 L91.1 23.0 L93.2 23.1 L95.1 23.6 L96.6 24.7 L97.5 26.2 L98.3 27.8 L99.6 29.1 L101.6 29.8 L104.1 30.3 L106.5 31.0 L108.2 32.2 L108.7 34.1 L108.4 36.4 L107.8 38.7 L107.5 40.8 L108.1 42.5 L109.2 44.0 L110.2 45.6 L110.6 47.4 L110.2 49.3 L109.3 51.3 L108.7 53.2 L109.0 54.8 L110.4 56.5 L112.4 58.2 L114.3 60.0Z" fill="none" stroke="#7E1520" stroke-width="2"/><circle cx="60" cy="60" r="40" fill="none" stroke="#7E1520" stroke-width="2.2"/><circle cx="60" cy="60" r="36" fill="#B2242F"/>
+<g transform="translate(0.8 1.2)" fill="#7E1520" opacity=".7"><path d="M41 44 C31 64 38 84 57 91 L57 82 C46 77 42 64 46 46 Z"/><path d="M79 44 C89 64 82 84 63 91 L63 82 C74 77 78 64 74 46 Z"/><polygon points="60.0,43.0 63.3,51.5 72.4,52.0 65.3,57.7 67.6,66.5 60.0,61.6 52.4,66.5 54.7,57.7 47.6,52.0 56.7,51.5"/></g>
+<g fill="#E4747B"><path d="M41 44 C31 64 38 84 57 91 L57 82 C46 77 42 64 46 46 Z"/><path d="M79 44 C89 64 82 84 63 91 L63 82 C74 77 78 64 74 46 Z"/><polygon points="60.0,43.0 63.3,51.5 72.4,52.0 65.3,57.7 67.6,66.5 60.0,61.6 52.4,66.5 54.7,57.7 47.6,52.0 56.7,51.5"/></g>
+<ellipse cx="44" cy="34" rx="12" ry="6" fill="#fff" opacity=".12" transform="rotate(-30 44 34)"/></symbol></svg>
+<div class="thread" role="presentation"></div>
+<div class="tabs"><div class="in"><a class="brand" href="#top" aria-label="Back to the top"><svg aria-hidden="true"><use href="#mD"/></svg></a><nav aria-label="Sections"><a href="#about">About</a><a href="#awards">Awards</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#notice">Nominate</a></nav></div></div>
+<section class="pocket" id="pocket" hidden aria-labelledby="h-pk"><div class="in">
+  <h2 id="h-pk">Make a thank-you link</h2>
+  <p>For an honouree or a nominee. Write their name, then send them the link. The page will open with their name on it.</p>
+  <form id="pkf" novalidate><input id="pkn" maxlength="40" autocomplete="off" aria-label="Their name" placeholder="their name"><button class="btn" type="submit">Make the link</button></form>
+  <p id="pkout" aria-live="polite"></p></div></section>
+<header class="cover" id="top">
+  <svg role="img" aria-label="ECMCA seal"><use href="#mD"/></svg>
+  <p class="sc" style="margin:0 auto">the ethio-canadian multicultural association</p>
+  <h1 id="h1">Thank you for <em>the good you do.</em></h1>
+  <p class="am" lang="am">መልካምነት በጎነት ያሸልማል</p>
+  <p class="what">We are a Calgary association that looks for people who quietly do good, in every community, and thanks them in public.</p>
+  <a class="btn" href="#notice">Nominate someone</a>
+  <figure class="arch soft"><img src="../img/hero.jpg" alt="An honouree receives the Appreciation Award trophy while the whole room applauds" width="1800" height="1012" fetchpriority="high" style="object-position:48% 50%"></figure>
+</header>
 
-<style>
-.sheet{position:relative;max-width:820px;margin:clamp(20px,5vw,64px) auto;background:var(--paper);padding:clamp(28px,6vw,80px) clamp(22px,6vw,84px);box-shadow:0 1px 0 #e9e3d6,0 30px 60px -30px rgba(40,30,15,.55)}
-.sheet+.sheet{margin-top:-20px}
-.lh{display:flex;align-items:center;gap:14px;padding-bottom:18px;border-bottom:1px solid #d9d1c2;margin-bottom:28px}
-.lh img{width:58px;height:58px}
-.lh b{display:block;font-size:16px}
-.lh span{display:block;font-size:13px;color:var(--soft);line-height:1.4}
-.date{text-align:right;color:var(--soft);font-size:15px}
-.re{font-weight:700;margin:22px 0 26px}
-.re .t{display:block;font-size:clamp(26px,4.4vw,40px);line-height:1.15;margin-top:6px}
-.re .am{display:block;font-weight:400;font-size:18px;margin-top:6px;color:var(--soft)}
-.sig{font:clamp(34px,5vw,46px)/1.2 "Nothing You Could Do",cursive;color:#20335a;margin-top:10px}
-.small{font-size:14px;color:var(--soft)}
-</style>
-<article class="sheet pocket" id="pocket" aria-labelledby="h-pk">
-  <p class="vb" id="h-pk">Mesfin's pocket</p>
-  <p>Write a name. You'll get a link to send them. When they open it, this letter is addressed to them.</p>
-  <form id="pkf" novalidate><label>Their name<input id="pkn" maxlength="40" autocomplete="off"></label>
-  <div class="row"><button type="submit" class="solid">Make their letter</button><a id="pkwa" href="#" rel="noopener" hidden>Send on WhatsApp</a><button type="button" id="pkcopy" hidden>Copy link</button></div>
-  <p id="pkmsg" aria-live="polite" class="small" style="margin-top:10px"></p></form>
-</article>
-<article class="sheet" id="top">
-  <header class="lh"><img src="../favicon.svg" alt="ECMCA seal"><div><b>Ethio-Canadian Multicultural Association</b><span class="am" lang="am">ኢትዮ-ካናዳ መልቲካልቸራል ማህበር</span><span>Southeast Calgary, Alberta · +1 587-718-2244</span></div></header>
-  <p class="date" id="date">Calgary</p>
-  <p class="to" id="to" hidden>Hand-delivered to <b id="toname"></b></p>
-  <p class="re">Re:<span class="t">No good deed goes unnoticed.</span><span class="am" lang="am">መልካምነት በጎነት ያሸልማል</span></p>
-  <p>Dear <span id="dear">friend</span>,</p>
-  <figure class="stamp right" style="--r:-6deg"><img src="../img/hero.jpg" alt="The award on stage" loading="lazy"><span class="val">25¢</span><div class="cap">The award on stage</div><svg class="pm" viewBox="0 0 150 150" style="--rot:-14deg" aria-hidden="true"><defs><path id="pm0" d="M75 75 m-50 0 a50 50 0 1 1 100 0 a50 50 0 1 1 -100 0"/></defs><circle cx="75" cy="75" r="62" fill="none" stroke="#B3261E" stroke-width="3"/><circle cx="75" cy="75" r="38" fill="none" stroke="#B3261E" stroke-width="2"/><text font-family="Courier Prime,monospace" font-size="13" font-weight="700" fill="#B3261E" letter-spacing="2.5"><textPath href="#pm0">CALGARY · ECMCA · CALGARY ·</textPath></text><text x="75" y="82" text-anchor="middle" font-family="Courier Prime,monospace" font-size="20" font-weight="700" fill="#B3261E">2025</text></svg></figure>
-  <p>Every year, we look for the people who quietly make life better for others. Any language, any background, anywhere. The ones who never ask to be thanked.</p>
-  <p>When we find them, we write to them, just like this. Then we gather their family and friends, and we thank them out loud.</p>
-  <p>We have been doing this for about ten years. It began in our Ethiopian community here in Calgary. Since then it has travelled to Addis Ababa and the United States, and it is open to anyone, from anywhere. It is the best part of my year.</p>
-  <figure class="stamp left" style="--r:5deg"><img src="../img/hug-stage.jpg" alt="An embrace after the award" loading="lazy"><span class="val">50¢</span><div class="cap">An embrace after the award</div><svg class="pm" viewBox="0 0 150 150" style="--rot:-7deg" aria-hidden="true"><defs><path id="pm1" d="M75 75 m-50 0 a50 50 0 1 1 100 0 a50 50 0 1 1 -100 0"/></defs><circle cx="75" cy="75" r="62" fill="none" stroke="#B3261E" stroke-width="3"/><circle cx="75" cy="75" r="38" fill="none" stroke="#B3261E" stroke-width="2"/><text font-family="Courier Prime,monospace" font-size="13" font-weight="700" fill="#B3261E" letter-spacing="2.5"><textPath href="#pm1">CALGARY · ECMCA · CALGARY ·</textPath></text><text x="75" y="82" text-anchor="middle" font-family="Courier Prime,monospace" font-size="20" font-weight="700" fill="#B3261E">2025</text></svg></figure>
-  <p>If you know someone who deserves a letter like this, please tell me. You will find a page for that at the end.</p>
-  <p>With gratitude,</p>
-  <div class="sig">Mesfin Wondimu</div>
-  <p class="small">Founder &amp; Director</p>
-</article>
-
-<style>
-.stamp{position:relative;width:clamp(150px,26vw,220px);padding:12px;background:radial-gradient(circle,var(--paper) 4px,transparent 4.6px) -6px -6px/12px 12px,var(--stampbg);filter:drop-shadow(0 6px 8px rgba(60,40,10,.22));transform:rotate(var(--r,0deg))}
-.stamp.right{float:right;margin:0 -clamp(10px,6vw,120px) 18px 24px;margin:0 0 18px 24px}
-.stamp.left{float:left;margin:0 24px 18px 0}
-.stamp img{width:100%;aspect-ratio:4/5;object-fit:cover;border:1px solid #c9bfa9}
-.stamp .val{position:absolute;left:18px;top:16px;font:700 15px "Courier Prime",monospace;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)}
-.stamp .cap{font-size:11px;line-height:1.3;text-align:center;padding-top:6px;color:var(--soft)}
-.pm{position:absolute;width:150px;height:150px;right:-50px;bottom:-30px;opacity:0;transform:scale(1.6) rotate(var(--rot,-12deg));pointer-events:none;mix-blend-mode:multiply}
-.pm.in{animation:thunk .45s cubic-bezier(.2,.9,.3,1.3) forwards}
-@keyframes thunk{0%{opacity:0;transform:scale(1.7) rotate(var(--rot,-12deg))}70%{opacity:.9;transform:scale(.96) rotate(var(--rot,-12deg))}100%{opacity:.82;transform:scale(1) rotate(var(--rot,-12deg))}}
-@media(max-width:620px){.stamp.right,.stamp.left{float:none;margin:10px auto 22px}}
-</style>
-
-<style>
-.encl h2,.album h2,.about h2,.pc h2,.ps h2{font-size:15px;text-transform:none;letter-spacing:.02em;color:var(--soft);margin-bottom:16px;font-weight:700}
-.encl table{width:100%;border-collapse:collapse;font-size:16px}
-.encl th{text-align:left;padding:14px 0 6px;font-size:15px;border-bottom:1px solid var(--ink)}
-.encl td{padding:8px 0;border-bottom:1px dashed #cfc6b5;vertical-align:top}
-.encl td:last-child{text-align:right;color:var(--soft);white-space:nowrap;padding-left:12px}
-</style>
-<article class="sheet" aria-labelledby="h-un">
-  <p class="vb">Notice.</p>
-  <h2 id="h-un" style="font-size:22px;margin-bottom:6px">The unphotographed</h2>
-  <p class="small">Some of the best things people do are never photographed.</p>
-  <ul class="unph">
-    <li>A neighbour who shovels every driveway on the street, all winter long.<span>No photo was taken.</span></li>
-    <li>A nurse who stays an hour after her shift so a stranger isn't alone.<span>No photo was taken.</span></li>
-    <li>A newcomer who translates letters for every family on her floor.<span>No photo was taken.</span></li>
-    <li>A taxi driver who never charges the old man going to the hospital.<span>No photo was taken.</span></li>
-  </ul>
-</article>
-<article class="sheet encl" aria-labelledby="h-enc">
-  <p class="vb">Thank.</p>
-  <h2 id="h-enc">Enclosed: the honours</h2>
-  <table>
-    <tbody>
-      <tr><th colspan="2">2025 · Calgary</th></tr>
-      <tr><td>Community service of the year</td><td>Calgary</td></tr>
-      <tr><td>Author of the year</td><td>Calgary</td></tr>
-      <tr><td>Best service of the year</td><td>Calgary</td></tr>
-      <tr><td>Best volunteer service</td><td>Calgary</td></tr>
-      <tr><td>Great family of the year</td><td>USA</td></tr>
-      <tr><td>Great brother of the year</td><td>Ethiopia</td></tr>
-      <tr><th colspan="2">2022 · Addis Ababa</th></tr>
-      <tr><td>Appreciation awards and special praise</td><td>Addis Ababa</td></tr>
-    </tbody>
-  </table>
-  <div class="pairs">
-    <div class="pair"><figure class="ph"><img src="../g/ho-02.jpg" alt="An honouree in an embroidered cape receives her certificate at home" loading="lazy"><figcaption>The moment</figcaption></figure><figure class="ce"><img src="../g/cert-a.jpg" alt="Her certificate of appreciation" loading="lazy"><figcaption>The certificate</figcaption></figure></div>
-    <div class="pair"><figure class="ph"><img src="../g/cl-15.jpg" alt="An honouree seated with his trophy and certificate, friends around him" loading="lazy" style="aspect-ratio:4/3"><figcaption>The moment</figcaption></figure><figure class="ce"><img src="../g/cert-b.jpg" alt="His trophy and certificate" loading="lazy" style="aspect-ratio:4/3"><figcaption>What he took home</figcaption></figure></div>
-    <div class="pair"><figure class="ph"><img src="../g/ce-08.jpg" alt="An honouree holds her certificate beside the presenter" loading="lazy"><figcaption>The moment</figcaption></figure><figure class="ce"><img src="../g/cert-c.jpg" alt="Her certificate of appreciation" loading="lazy"><figcaption>The certificate</figcaption></figure></div>
+<section class="part about" id="about" aria-labelledby="h-ab">
+  <div class="orn"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 12 6 6 12 0 6z" fill="currentColor"/></svg></div><h2 id="h-ab">About us</h2>
+  <p class="motto">A culture of encouraging, appreciating, recognizing and rewarding those who do good work.</p>
+  <p class="am" lang="am">መልካም ስራ ለሠራ ሰው የማበረታት፣ የማድነቅ፣ ዕውቅና የመስጠትና የመሸለም ባህላችን ይዳብር</p>
+  <figure class="arch soft"><img src="../img/founder.jpg" alt="Mesfin Wondimu, founder, beside the association's banner" loading="lazy" width="900" height="1118"></figure>
+  <div class="nm">Mesfin Wondimu</div><div class="rl">Founder &amp; Director</div>
+  <div class="stanzas">
+    <h3 class="sc">how it began</h3><p>It began with a simple idea: the people who give the most rarely hear thank you. So we started saying it, with a letter, a certificate and an evening among family and friends. For about ten years now, the awards have gone to people in Calgary, Addis Ababa and the United States.</p>
+    <h3 class="sc">our mission</h3><p>Working with individuals and families from every community to encourage, support and open new possibilities.</p>
+    <h3 class="sc">our vision</h3><p>Strong individuals, strong families, communities that last.</p>
+    <h3 class="sc">what we value</h3><p>Respect and dignity. Honouring people. Creativity. Sharing culture. Collaboration. Valuing diversity.</p>
   </div>
-</article>
+  <figure class="board soft"><img src="../img/board.jpg" alt="Three board members in suits and hats at the event hall" loading="lazy" width="690" height="1000"><figcaption>Board members at the event hall, 2025. With thanks to friends like <a href="https://isaacnicas.github.io/masfins-chair/" rel="noopener">Salon Addis Ababa</a>, and the families who sponsor each year's awards.</figcaption></figure>
+</section>
 
-<style>
-.album{max-width:1000px}
-.ssheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0;background:var(--stampbg);padding:8px;border:1px solid #d6cbb3}
-.ssheet button{position:relative;border:0;padding:10px;background:radial-gradient(circle,var(--stampbg) 4px,transparent 4.6px) -6px -6px/12px 12px,#fff;cursor:zoom-in;margin:4px}
-.ssheet img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.ssheet .d{position:absolute;left:14px;top:12px;font:700 13px "Courier Prime",monospace;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.8)}
-.ssheet .o{display:block;font-size:11px;color:var(--soft);padding-top:4px;text-align:center}
-.lb{position:fixed;inset:0;z-index:60;background:rgba(31,27,22,.92);display:none;place-items:center;padding:56px 12px}
-.lb.open{display:grid}
-.lb figure{margin:0;background:#fff;padding:14px 14px 10px;max-width:min(92vw,900px);transform:rotate(-1deg)}
-.lb img{max-height:72vh;width:auto;margin:0 auto}
-.lb figcaption{font:22px "Nothing You Could Do",cursive;text-align:center;padding-top:6px}
-.lb button{position:absolute;width:50px;height:50px;border:0;background:#fff;font:22px "Courier Prime",monospace;cursor:pointer}
-.lb .x{top:10px;right:10px}.lb .pv{left:10px;top:50%}.lb .nx{right:10px;top:50%}
-</style>
-<article class="sheet album" aria-labelledby="h-alb">
-  <p class="vb">Celebrate.</p>
-  <h2 id="h-alb">Thank you, in every language</h2>
-  <div class="tongues" id="tongues"></div>
-  <h2>From our stamp album</h2>
-  <div class="ssheet" id="ssheet"></div>
-</article>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button class="x" id="lx" aria-label="Close">&times;</button><button class="pv" id="lp" aria-label="Previous">&larr;</button><figure><img id="limg" alt=""><figcaption id="lcap"></figcaption></figure><button class="nx" id="ln" aria-label="Next">&rarr;</button></div>
+<section class="part awards" id="awards" aria-labelledby="h-aw">
+  <div class="orn"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 12 6 6 12 0 6z" fill="currentColor"/></svg></div><h2 id="h-aw">The awards</h2>
+  <p class="lead">Every year we ask the community one question: who has been quietly doing good? Then we thank them in public, with a certificate, a trophy and an evening among family and friends.</p>
+  <div class="prog"><p class="sc" style="margin-bottom:18px">honours given</p><h3>2025</h3><span class="sc">calgary</span><ul><li>Community service of the year</li><li>Author of the year</li><li>Best service of the year</li><li>Best volunteer service</li><li>Great family of the year <i>· USA</i></li><li>Great brother of the year <i>· Ethiopia</i></li></ul><h3>2022</h3><span class="sc">addis ababa</span><ul><li>Appreciation awards and special praise</li></ul></div>
+  <div class="unph"><h3>The unphotographed</h3><p>Some of the best things people do are never photographed. These are the people we look for.</p><ul><li>A neighbour who shovels every driveway on the street, all winter long.<span>No photo was taken.</span></li><li>A nurse who stays an hour after her shift so a stranger isn't alone.<span>No photo was taken.</span></li><li>A newcomer who translates letters for every family on her floor.<span>No photo was taken.</span></li><li>A taxi driver who never charges the old man going to the hospital.<span>No photo was taken.</span></li></ul></div>
+</section>
 
-<style>
-.about dl{margin:0}
-.about dt{font-weight:700;margin-top:16px}
-.about dd{margin:2px 0 0}
-.about .bstamp{float:right;margin:0 0 16px 24px}
-</style>
-<article class="sheet about" aria-labelledby="h-ab">
-  <h2 id="h-ab">A little about us</h2>
-  <figure class="stamp right" style="--r:4deg"><img src="../img/board.jpg" alt="Our board, 2025" loading="lazy"><span class="val">75¢</span><div class="cap">Our board, 2025</div><svg class="pm" viewBox="0 0 150 150" style="--rot:0deg" aria-hidden="true"><defs><path id="pm2" d="M75 75 m-50 0 a50 50 0 1 1 100 0 a50 50 0 1 1 -100 0"/></defs><circle cx="75" cy="75" r="62" fill="none" stroke="#B3261E" stroke-width="3"/><circle cx="75" cy="75" r="38" fill="none" stroke="#B3261E" stroke-width="2"/><text font-family="Courier Prime,monospace" font-size="13" font-weight="700" fill="#B3261E" letter-spacing="2.5"><textPath href="#pm2">CALGARY · ECMCA · CALGARY ·</textPath></text><text x="75" y="82" text-anchor="middle" font-family="Courier Prime,monospace" font-size="20" font-weight="700" fill="#B3261E">2025</text></svg></figure>
-  <dl>
-    <dt>How it began</dt><dd>With a simple idea: the people who give the most rarely hear thank you. So we started saying it.</dd>
-    <dt>Our mission</dt><dd>Working with individuals and families from every community to encourage, support and open new possibilities.</dd>
-    <dt>Our vision</dt><dd>Strong individuals, strong families, communities that last.</dd>
-    <dt>What we value</dt><dd>Respect and dignity. Honouring people. Creativity. Sharing culture. Collaboration. Valuing diversity.</dd>
-    <dt>Friends</dt><dd><a href="https://isaacnicas.github.io/masfins-chair/" rel="noopener">Salon Addis Ababa</a>, and the families who sponsor each year's awards.</dd>
-  </dl>
-  <div style="clear:both"></div>
-</article>
+<section class="part events" id="events" aria-labelledby="h-ev">
+  <div class="inv">
+    <div class="orn"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 12 6 6 12 0 6z" fill="currentColor"/></svg></div><h2 class="h" id="h-ev">You are warmly invited</h2>
+    <p class="sc" style="margin:0 auto">to the appreciation awards evening</p>
+    <p class="when">Saturday, the twelfth of June, 2027<br>at six o'clock in the evening<br>Calgary, Alberta</p>
+    <p style="font-style:italic">Everyone is welcome.</p>
+    <p class="links"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ECMCA%20Appreciation%20Awards&amp;dates=20270613T000000Z/20270613T040000Z&amp;location=Calgary%2C%20Alberta" rel="noopener">Add to my calendar</a><a href="https://wa.me/15877182244?text=Hello%2C%20I%20would%20like%20to%20attend%20the%20ECMCA%20Appreciation%20Awards." rel="noopener">I'd like to attend</a></p>
+    <p class="samp">A sample date, to show how upcoming events will look.</p>
+  </div>
+  <div class="trio">
+    <figure class="arch soft" style="margin:0"><img src="../img/guests.jpg" alt="Guests of many ages and cultures at round tables" loading="lazy" width="1000" height="1333"></figure>
+    <figure class="arch soft" style="margin:0"><img src="../img/hug-stage.jpg" alt="An honouree embraces a guest moments after receiving her award" loading="lazy" width="900" height="1600"></figure>
+    <figure class="arch soft" style="margin:0"><img src="../img/trophy-grey.jpg" alt="An honouree speaks with his trophy in hand" loading="lazy" width="900" height="1200" style="object-position:50% 30%"></figure>
+  </div>
+</section>
 
-<style>
-.pc .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;align-items:start}
-.pc label{display:grid;gap:4px;font-weight:700;margin-bottom:12px;font-size:15px}
-.pc input,.pc textarea{font:16px "Courier Prime",monospace;padding:10px;border:0;border-bottom:1.5px solid var(--ink);background:transparent;color:var(--ink);width:100%}
-.pc textarea{border:1.5px solid var(--ink);min-height:110px;resize:vertical}
-.pc .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-.pc button,.pc a.b{display:inline-flex;align-items:center;min-height:46px;padding:0 16px;border:1.5px solid var(--ink);background:none;color:var(--ink);font:700 15px "Courier Prime",monospace;cursor:pointer;text-decoration:none}
-.pc button.solid{background:var(--ink);color:var(--paper)}
-.pc canvas{width:100%;height:auto;display:block;box-shadow:0 18px 34px -18px rgba(40,30,15,.5);transform:rotate(1deg)}
-.pc .msg{font-size:14px;color:var(--soft);min-height:1.4em}
-@media(max-width:760px){.pc .grid{grid-template-columns:1fr}}
-</style>
-<article class="sheet pc" aria-labelledby="h-pc">
-  <p class="vb">Pass it on.</p>
-  <h2 id="h-pc">Your turn: send a thank-you postcard</h2>
-  <div class="grid">
-    <form id="pcf" novalidate>
-      <label>To<input id="p-to" maxlength="30" placeholder="Their name" autocomplete="off"></label>
-      <label>Message<textarea id="p-msg" maxlength="200" placeholder="Thank you for..."></textarea></label>
-      <label>From<input id="p-from" maxlength="30" placeholder="Your name" autocomplete="name"></label>
-      <div class="row"><button type="button" class="solid" id="p-share">Share it</button><button type="button" id="p-save">Save picture</button><a class="b" id="p-wa" href="#" rel="noopener">Words on WhatsApp</a></div>
-      <p class="msg" id="p-note" aria-live="polite"></p>
+<section class="part gallery" id="gallery" aria-labelledby="h-gal">
+  <div class="orn"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 12 6 6 12 0 6z" fill="currentColor"/></svg></div><h2 id="h-gal">Gallery</h2>
+  <div class="filt" id="filt" role="group" aria-label="Show photos from"></div>
+  <div class="grid-ph" id="grid"></div>
+</section>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo"><button class="x" id="lbx" aria-label="Close">&times;</button><img id="lbimg" alt=""><div class="bar"><button id="lbp" aria-label="Previous photo">&larr;</button><span id="lbcap"></span><button id="lbn" aria-label="Next photo">&rarr;</button></div></div>
+
+<section class="part notice" id="notice" aria-labelledby="h-not">
+  <div class="orn"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0 12 6 6 12 0 6z" fill="currentColor"/></svg></div><h2 id="h-not">Who deserves a thank you?</h2>
+  <p>Tell us about someone who quietly does good. We read every one.</p>
+  <form class="nom" id="nom" novalidate>
+      <label>Their name<input id="who" autocomplete="off"></label>
+      <label>Why do they deserve a thank you?<textarea id="what" rows="4"></textarea></label>
+      <div class="two"><label>Your name<input id="me" autocomplete="name"></label><label>Your phone or email<input id="reach"></label></div>
+      <button class="btn" type="submit">Write the message</button>
+      <div class="out" id="nomout" hidden aria-live="polite"><a class="btn" id="wa" href="#" rel="noopener">Send on WhatsApp</a> <button type="button" class="link" id="copy">Copy the message</button><p id="copied">To +1 587-718-2244. Nothing is sent until you press send.</p></div>
     </form>
-    <canvas id="pcv" width="1500" height="1000" role="img" aria-label="Your postcard"></canvas>
-  </div>
-</article>
-
-<style>
-.ps .lead{font-weight:700;font-size:18px}
-.ps label{display:grid;gap:4px;font-weight:700;margin-bottom:12px;font-size:15px}
-.ps input,.ps textarea{font:16px "Courier Prime",monospace;padding:10px 2px;border:0;border-bottom:1.5px dashed var(--ink);background:transparent;color:var(--ink);width:100%}
-.ps textarea{min-height:90px;resize:vertical}
-.ps button{min-height:48px;padding:0 22px;border:0;background:var(--red);color:#fff;font:700 16px "Courier Prime",monospace;cursor:pointer}
-.ps .ok{display:none}.ps .ok.on{display:block}
-</style>
-<article class="sheet ps" id="nominate" aria-labelledby="h-ps">
-  <p class="lead" id="h-ps">P.S. Who deserves a letter like this?</p>
-  <form id="psf" novalidate>
-    <label>Their name<input id="s1" autocomplete="off"></label>
-    <label>Why they deserve a thank you<textarea id="s2"></textarea></label>
-    <label>Your name<input id="s3" autocomplete="name"></label>
-    <label>Your phone or email<input id="s4"></label>
-    <button type="submit">Send to Mesfin</button>
-    <p class="ok" id="sok" aria-live="polite" style="margin-top:12px">Almost there: <a id="swa" href="#" rel="noopener">send it on WhatsApp</a>. Nothing is sent until you press send.</p>
-  </form>
-</article>
-
-<style>
-.env{max-width:820px;margin:0 auto 90px;padding:clamp(24px,4vw,40px);background:var(--paper);border:10px solid transparent;border-image:repeating-linear-gradient(135deg,var(--red) 0 16px,var(--paper) 16px 32px) 10;font-size:14px;text-align:center}
-.env img{width:60px;height:60px;margin:0 auto 8px}
-.env .land{color:var(--soft);margin-top:14px}
-.env .bye{font:30px "Nothing You Could Do",cursive;margin:10px 0}
-</style>
-<footer class="env">
-  <img src="../favicon.svg" alt="">
-  <b>Ethio-Canadian Multicultural Association</b><br>Southeast Calgary · WhatsApp <a href="https://wa.me/15877182244" rel="noopener">+1 587-718-2244</a> · Facebook <a href="https://www.facebook.com/ethiocmca" rel="noopener">ethiocmca</a>
-  <p class="bye">Thank you for your time!</p>
+</section>
+<div class="thread" role="presentation"></div>
+<footer class="back">
+  <p class="tongues" aria-label="Thank you, in many languages"><span>Thank you</span><span>Merci</span><span>Asante</span><span class="am" lang="am">አመሰግናለሁ</span><span>Gracias</span><span>Shukran</span><span>Salamat</span><span>Dziękuję</span><span>Obrigado</span><span>Dhanyavaad</span><span>Ngiyabonga</span><span>Grazie</span><span>Xièxie</span></p>
+  <svg role="img" aria-label="ECMCA seal"><use href="#mD"/></svg>
+  <div style="font-size:24px">Ethio-Canadian Multicultural Association</div>
+  <div class="am" lang="am" style="color:var(--soft)">ኢትዮ-ካናዳ መልቲካልቸራል ማህበር</div>
+  <div class="info"><span>WhatsApp <a href="https://wa.me/15877182244" rel="noopener">+1 587-718-2244</a></span><span>Facebook <a href="https://www.facebook.com/ethiocmca" rel="noopener">ethiocmca</a></span><span>Southeast Calgary</span></div>
   <p class="land">We acknowledge that we are gathered on the traditional territories of the people of the Treaty 7 region in Southern Alberta, including the Blackfoot Confederacy (Siksika, Piikani and Kainai First Nations), the Tsuut'ina First Nation and the Stoney Nakoda (Chiniki, Bearspaw and Wesley First Nations). Calgary is also home to the Métis Nation of Alberta, Region 3.</p>
+  <small>&copy; <span id="yr"></span> ECMCA, Calgary. Thank you for your time!</small>
 </footer>
-
-<style>.drafts{position:fixed;left:12px;bottom:12px;z-index:45;display:flex;align-items:center;gap:2px;padding:4px 6px 4px 14px;border-radius:999px;background:rgba(20,17,20,.86);color:#F2EEE8;font:500 15px "Alegreya",serif;box-shadow:0 6px 20px rgba(0,0,0,.25);backdrop-filter:blur(6px)}
-.drafts a,.drafts button{display:grid;place-items:center;min-width:38px;height:38px;border-radius:999px;color:#F2EEE8;text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;padding:0 8px}
-.drafts a[aria-current]{background:#F9C11F;color:#3A2C15;font-weight:700}
-.drafts button[aria-pressed=true]{background:#F2EEE8;color:#141114}
-.drafts .dsep{width:1px;height:22px;background:#5a5056;margin:0 4px}</style>
-<nav class="drafts" aria-label="Drafts"><span>Draft</span><a href="../" title="The first draft">1</a><a href="../2/" title="The festival">2</a><a href="../3/" aria-current="page" title="The letter">3</a><a href="../4/" title="The hall of honour">4</a><a href="../5/" title="The show">5</a></nav>
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const Q=new URLSearchParams(location.search);
-const fn=(Q.get('for')||'').trim().slice(0,40);if(fn){$('#dear').textContent=fn;$('#toname').textContent=fn;$('#to').hidden=false}
-if(Q.has('pocket')){$('#pocket').classList.add('on');const base=location.origin+location.pathname;let link='';
-  $('#pkf').addEventListener('submit',e=>{e.preventDefault();const n=$('#pkn').value.trim();if(!n){$('#pkn').focus();return}link=base+'?for='+encodeURIComponent(n);$('#pkwa').href='https://wa.me/?text='+encodeURIComponent(`${n}, I wrote you a letter: ${link}`);$('#pkwa').hidden=false;$('#pkcopy').hidden=false;$('#pkmsg').textContent=link});
-  $('#pkcopy').addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText(link);ok=true}catch(_){}$('#pkmsg').textContent=ok?'Copied. Send it however you like.':link})}
-const TG=[['Thank you','English'],['Merci','French'],['Asante','Swahili'],['አመሰግናለሁ','Amharic',1],['Gracias','Spanish'],['Shukran','Arabic'],['Salamat','Tagalog'],['Dziękuję','Polish'],['Obrigado','Portuguese'],['Dhanyavaad','Hindi'],['Danke','German'],['Ngiyabonga','Zulu'],['Grazie','Italian'],['Xièxie','Mandarin']];
-$('#tongues').innerHTML=TG.map(([w,l,a],i)=>`<span class="tg" style="--fs:${w.length>8?12:w.length>6?14:15}px;--r:${[-8,6,-3,9,-6,4,-10,7,-4,8,-7,5,-9,3][i]}deg"><span${a?' class="am" lang="am"':''}>${w}</span><small>${l}</small></span>`).join('');
-const d=new Date();$('#date').textContent='Calgary, '+d.toLocaleDateString('en-CA',{year:'numeric',month:'long',day:'numeric'});
-/* postmarks thunk once */
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.6});
-$$('.pm').forEach(p=>io.observe(p));
-/* stamp album */
-const P=[['ev-18','Evenings'],['ce-10','Ceremonies'],['ev-11','Evenings'],['cl-14','Classrooms'],['fe-24','Festivals'],['ho-25','At home'],['ev-13','Evenings'],['ce-07','Ceremonies'],['ad-23','Addis Ababa'],['cl-19','Classrooms'],['ev-17','Evenings'],['ce-05','Ceremonies'],['fe-22','Festivals'],['ev-12','Evenings'],['ho-02','At home'],['ce-06','Ceremonies'],['ev-16','Evenings'],['cl-15','Classrooms'],['ce-03','Ceremonies'],['ev-28','Evenings'],['ce-08','Ceremonies']];
-$('#ssheet').innerHTML=P.map(([f,o],i)=>`<button type="button" data-i="${i}" aria-label="Open stamp: ${o}"><img src="../g/${f}.jpg" alt="${o}" loading="lazy"><span class="d">${[25,50,10,75][i%4]}¢</span><span class="o">${o}</span></button>`).join('');
-const lb=$('#lb');let at=0;const show=i=>{at=(i+P.length)%P.length;$('#limg').src=`../g/${P[at][0]}.jpg`;$('#limg').alt=P[at][1];$('#lcap').textContent=P[at][1]};
-$('#ssheet').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show(+b.dataset.i);lb.classList.add('open');$('#lx').focus()});
-$('#lx').addEventListener('click',()=>lb.classList.remove('open'));$('#lp').addEventListener('click',()=>show(at-1));$('#ln').addEventListener('click',()=>show(at+1));
-addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowRight')show(at+1);if(e.key==='ArrowLeft')show(at-1)});
-/* postcard */
-const C=$('#pcv'),x=C.getContext('2d');const seal=new Image();seal.src='../favicon.svg';
-const wrap=(t,w)=>{const o=[];for(const pa of t.split('\n')){let l='';for(const wd of pa.split(' ')){const tr=l?l+' '+wd:wd;if(x.measureText(tr).width>w&&l){o.push(l);l=wd}else l=tr}o.push(l)}return o};
-const draw=()=>{const to=$('#p-to').value.trim()||'Someone special',m=$('#p-msg').value.trim()||'Thank you for everything you do for others. It does not go unnoticed.',fr=$('#p-from').value.trim();
-  x.fillStyle='#fffdf6';x.fillRect(0,0,1500,1000);x.strokeStyle='#d9cfbd';x.lineWidth=3;x.beginPath();x.moveTo(900,90);x.lineTo(900,910);x.stroke();
-  x.fillStyle='#1f1b16';x.font='600 64px "Nothing You Could Do", cursive';const ls=wrap(m,760).slice(0,8);ls.forEach((l,i)=>x.fillText(l,80,200+i*86));
-  x.font='600 58px "Nothing You Could Do", cursive';x.fillText(fr?'— '+fr:'— with thanks',80,Math.min(200+ls.length*86+70,900));
-  x.strokeStyle='#bfb3a0';x.lineWidth=2;for(let i=0;i<3;i++){x.beginPath();x.moveTo(960,560+i*110);x.lineTo(1420,560+i*110);x.stroke()}
-  x.font='600 60px "Nothing You Could Do", cursive';x.fillText(to.slice(0,22),970,540);
-  x.font='700 26px "Courier Prime", monospace';x.fillStyle='#5d554b';x.fillText('TO:',960,470);
-  x.fillStyle='#f3ecdc';x.fillRect(1230,90,190,230);x.strokeStyle='#c9bfa9';x.strokeRect(1240,100,170,210);
-  if(seal.complete&&seal.naturalWidth)x.drawImage(seal,1255,125,140,140);
-  x.save();x.globalAlpha=.75;x.strokeStyle='#B3261E';x.lineWidth=5;x.beginPath();x.arc(1180,300,85,0,Math.PI*2);x.stroke();x.beginPath();x.arc(1180,300,62,0,Math.PI*2);x.stroke();x.fillStyle='#B3261E';x.font='700 26px "Courier Prime", monospace';x.textAlign='center';x.fillText('CALGARY',1180,292);x.fillText(String(new Date().getFullYear()),1180,324);x.restore();
-  x.font='400 22px "Courier Prime", monospace';x.fillStyle='#5d554b';x.fillText('ECMCA · International Appreciation Award',80,940);
-  $('#p-wa').href='https://wa.me/?text='+encodeURIComponent(`Dear ${to},\n\n${m}`+(fr?`\n\n${fr}`:''))};
-['#p-to','#p-msg','#p-from'].forEach(s=>$(s).addEventListener('input',draw));seal.onload=draw;(document.fonts?document.fonts.ready:Promise.resolve()).then(draw);draw();
-const blob=()=>new Promise(r=>C.toBlob(r,'image/png'));
-$('#p-save').addEventListener('click',async()=>{draw();const b=await blob();const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='thank-you-postcard.png';document.body.append(a);a.click();a.remove();$('#p-note').textContent='Saved. Send it however you like.'});
-$('#p-share').addEventListener('click',async()=>{draw();try{const b=await blob();const f=new File([b],'thank-you-postcard.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'A thank-you postcard'});return}}catch(e){if(e&&e.name==='AbortError')return}$('#p-note').textContent='Sharing a picture works on phones. On a computer, use "Save picture".'});
-/* P.S. */
-$('#psf').addEventListener('submit',e=>{e.preventDefault();const a=$('#s1').value.trim(),b=$('#s2').value.trim(),c=$('#s3').value.trim(),dd=$('#s4').value.trim();if(!a){$('#s1').focus();return}if(!b){$('#s2').focus();return}
-  const t=`Dear Mesfin,\n\nI would like to recommend ${a} for an Appreciation Award.\n\n${b}`+(c?`\n\nFrom ${c}`:'')+(dd?`\n${dd}`:'');$('#swa').href='https://wa.me/15877182244?text='+encodeURIComponent(t);$('#sok').classList.add('on')});
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('#yr').textContent=new Date().getFullYear();
+/* tabs: mark the section you are in */
+const tabs=$$('.tabs nav a'),secs=tabs.map(a=>$(a.getAttribute('href'))),top=$('#top');
+if('IntersectionObserver' in window){const so=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;const i=secs.indexOf(x.target);if(i<0&&x.target!==top)return;tabs.forEach((a,j)=>a.setAttribute('aria-current',i===j));const a=tabs[i];a&&a.parentNode.scrollTo({left:a.offsetLeft-40,behavior:'smooth'})}),{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>s&&so.observe(s));so.observe(top)}
+/* photos settle in once */
+if('IntersectionObserver' in window&&!still){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.2});$$('.soft').forEach(e=>io.observe(e))}else $$('.soft').forEach(e=>e.classList.add('in'));
+/* ?for=Name : a thank-you link for an honouree or nominee */
+const Q=new URLSearchParams(location.search),fn=(Q.get('for')||'').trim().slice(0,40);
+if(fn){const h=$('#h1');h.textContent=fn+', thank you for ';const em=document.createElement('em');em.textContent='the good you do.';h.append(em);document.title=fn+', thank you · ECMCA'}
+if(Q.has('pocket')){$('#pocket').hidden=false;let link='';
+  $('#pkf').addEventListener('submit',e=>{e.preventDefault();const n=$('#pkn').value.trim();if(!n){$('#pkn').focus();return}
+    link=location.origin+location.pathname+'?for='+encodeURIComponent(n);const o=$('#pkout');o.textContent=link+' ';
+    const wa=document.createElement('a');wa.className='b';wa.href='https://wa.me/?text='+encodeURIComponent(n+', thank you for the good you do. '+link);wa.textContent='Send on WhatsApp';wa.rel='noopener';
+    const cp=document.createElement('button');cp.type='button';cp.textContent='Copy the link';cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(link);cp.textContent='Copied'}catch(_){cp.textContent='Select the link and copy it'}});
+    o.append(document.createElement('br'),wa,cp)})}
+/* gallery, grouped by occasion */
+const pages=[['Evenings, Calgary',['ev-18','ev-13','ev-17','ev-11','ev-12','ev-16','ev-28']],['Ceremonies, Calgary',['ce-10','ce-05','ce-07','ce-03','ce-06','ce-08']],['Classrooms',['cl-14','cl-19','cl-15']],['Festivals',['fe-24','fe-22']],['At home',['ho-25','ho-02']],['Addis Ababa, 2022',['ad-23']]];
+const all=pages.flatMap(([c,fs])=>fs.map(f=>[f,c]));let cur=-1;
+const F=$('#filt'),G=$('#grid');
+F.innerHTML=`<button type="button" data-i="-1" aria-pressed="true">All</button>`+pages.map((p,i)=>`<button type="button" data-i="${i}" aria-pressed="false">${p[0]}</button>`).join('');
+const draw=()=>{const list=cur<0?all:all.filter(x=>x[1]===pages[cur][0]);G.innerHTML=list.map(([f,c])=>`<button type="button" class="ph" data-n="${all.findIndex(x=>x[0]===f)}"><img src="../g/${f}.jpg" alt="${c}" loading="lazy"></button>`).join('');$$('#filt button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===cur))};
+draw();F.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.i;draw()});
+const lb=$('#lb'),LI=$('#lbimg');let at=0,last=null;
+const show=i=>{at=(i+all.length)%all.length;LI.src=`g/${all[at][0]}.jpg`;LI.alt=all[at][1];$('#lbcap').textContent=all[at][1]+' · '+(at+1)+' of '+all.length};
+const open=i=>{last=document.activeElement;lb.hidden=false;show(i);$('#lbx').focus()},close=()=>{lb.hidden=true;last&&last.focus()};
+G.addEventListener('click',e=>{const b=e.target.closest('.ph');if(b)open(+b.dataset.n)});
+$('#lbx').addEventListener('click',close);$('#lbp').addEventListener('click',()=>show(at-1));$('#lbn').addEventListener('click',()=>show(at+1));
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(at+1);if(e.key==='ArrowLeft')show(at-1)});
+/* nominate: becomes a WhatsApp message; nothing is sent until they press send */
+$('#nom').addEventListener('submit',e=>{e.preventDefault();const v=id=>$('#'+id).value.trim();
+  if(!v('who')){$('#who').focus();return}if(!v('what')){$('#what').focus();return}
+  const text=`Dear ECMCA,\n\nI would like to recommend ${v('who')} for an Appreciation Award.\n\n${v('what')}`+(v('me')?`\n\nFrom ${v('me')}`:'')+(v('reach')?`\n${v('reach')}`:'');
+  const o=$('#nomout');o.hidden=false;$('#wa').href='https://wa.me/15877182244?text='+encodeURIComponent(text);o.dataset.text=text;$('#wa').focus()});
+$('#copy').addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText($('#nomout').dataset.text||'');ok=true}catch(_){}$('#copied').textContent=ok?'Copied.':'Copy did not work here. Select the text and copy it by hand.'});
 }
 </script>
+<style>.drafts{position:fixed;left:12px;bottom:12px;z-index:45;display:flex;align-items:center;gap:2px;padding:4px 6px 4px 14px;border-radius:999px;background:rgba(20,17,20,.86);color:#F2EEE8;font:500 15px "Alegreya",Georgia,serif;box-shadow:0 6px 20px rgba(0,0,0,.25);backdrop-filter:blur(6px)}
+.drafts a{display:grid;place-items:center;min-width:38px;height:38px;border-radius:999px;color:#F2EEE8;text-decoration:none;padding:0 8px}
+.drafts a[aria-current]{background:#F9C11F;color:#3A2C15;font-weight:700}</style>
+<nav class="drafts" aria-label="Drafts"><span>Draft</span><a href="../" title="The first draft">1</a><a href="../2/" title="The annual">2</a><a href="../3/" aria-current="page" title="The invitation">3</a></nav>
 </body>
 </html>
